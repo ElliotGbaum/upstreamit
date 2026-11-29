@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-11-28T16:49:29.097Z
+Run: 2026-11-29T16:54:29.165Z
 
 ## Sources
 
@@ -36,15 +36,15 @@ Run: 2026-11-28T16:49:29.097Z
 | openjobsdata | greenhouse | unchanged | — | — | — |
 | openjobsdata | lever | unchanged | — | — | — |
 | commoncrawl | ashby | unchanged | — | — | — |
-| commoncrawl | greenhouse | fetched | 1872 | 87 | — |
+| commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261126 | — | — | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261126 | — | — | — |
 | wayback | greenhouse | fetched | 0 | 0 | — |
-| wayback | greenhouse | fetched | 0 | 0 | — |
+| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261127) | — | — | — |
 | wayback | lever | fetched | 0 | 0 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
@@ -53,7 +53,7 @@ Run: 2026-11-28T16:49:29.097Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6376 | +0 | -0 | 8575 |
-| greenhouse | 15927 | +12 | -0 | 15983 |
+| greenhouse | 15927 | +0 | -0 | 15983 |
 | lever | 8753 | +0 | -0 | 8763 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -89,8 +89,6 @@ Run: 2026-11-28T16:49:29.097Z
 | openjobsdata | 263 | 0 |
 | wayback | 201 | 13 |
 | cryptojobs | 97 | 0 |
-
-Added: apprenti, ascd, atlassian, atxacquisitions, finalsite, lionsgate, machindustries, madisonreed, mojorank, motion2aikorea, ncinoearlytalent, synthbeeinc
 
 ### lever — contribution by source
 
