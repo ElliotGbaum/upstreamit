@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-11-29T16:54:29.165Z
+Run: 2026-11-30T21:21:09.316Z
 
 ## Sources
 
@@ -11,9 +11,9 @@ Run: 2026-11-29T16:54:29.165Z
 | hf-latmay | lever | unchanged | — | — | — |
 | backfill | ashby | fetched | 4174 | 1 | — |
 | workday-repair | workday | fetched | 1402 | 0 | — |
-| openroles | ashby | unchanged | — | — | — |
-| openroles | greenhouse | unchanged | — | — | — |
-| openroles | lever | unchanged | — | — | — |
+| openroles | ashby | fetched | 3562 | 0 | `14ed92c` 2026-11-30 |
+| openroles | greenhouse | fetched | 5102 | 1 | `14ed92c` 2026-11-30 |
+| openroles | lever | fetched | 1927 | 0 | `14ed92c` 2026-11-30 |
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
@@ -42,9 +42,9 @@ Run: 2026-11-29T16:54:29.165Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261126 | — | — | — |
-| wayback | greenhouse | fetched | 0 | 0 | — |
-| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261127) | — | — | — |
+| wayback | ashby | fetched | 332 | 6 | — |
+| wayback | greenhouse | fetched | 6 | 0 | — |
+| wayback | greenhouse | fetched | 14 | 1 | — |
 | wayback | lever | fetched | 0 | 0 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
@@ -52,8 +52,8 @@ Run: 2026-11-29T16:54:29.165Z
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6376 | +0 | -0 | 8575 |
-| greenhouse | 15927 | +0 | -0 | 15983 |
+| ashby | 6428 | +52 | -0 | 8627 |
+| greenhouse | 15930 | +3 | -0 | 15986 |
 | lever | 8753 | +0 | -0 | 8763 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -61,43 +61,47 @@ Run: 2026-11-29T16:54:29.165Z
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 5570 | 692 |
-| commoncrawl | 4216 | 58 |
-| backfill | 4174 | 23 |
+| hf-latmay | 5570 | 688 |
+| commoncrawl | 4216 | 39 |
+| backfill | 4174 | 22 |
 | kalil | 4170 | 4 |
-| openroles | 3434 | 6 |
+| openroles | 3562 | 44 |
 | feashliaa | 3161 | 4 |
-| wayback | 2122 | 146 |
+| wayback | 2184 | 148 |
 | jobseek | 929 | 7 |
 | outscal | 235 | 8 |
-| cryptojobs | 183 | 3 |
+| cryptojobs | 183 | 2 |
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
+
+Added: avallon, bay, biorender-inc, boltz, covera-health, formulary, frontier-radiology, getpinpoint, gr8-tech, h55, hapticarobotics, harbor, helmguard, hextronics, hyperscale-power, immoweb, immowelt, irbc, irestore, janea-systems, … (52 total)
 
 ### greenhouse — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14325 | 4041 |
-| feashliaa | 8333 | 167 |
-| commoncrawl | 7651 | 311 |
-| kalil | 7360 | 299 |
-| openroles | 4976 | 38 |
+| hf-latmay | 14325 | 4018 |
+| feashliaa | 8333 | 164 |
+| commoncrawl | 7651 | 301 |
+| kalil | 7360 | 298 |
+| openroles | 5102 | 41 |
 | jobseek | 2545 | 23 |
 | outscal | 642 | 20 |
 | openjobsdata | 263 | 0 |
-| wayback | 201 | 13 |
+| wayback | 207 | 13 |
 | cryptojobs | 97 | 0 |
+
+Added: bchomeloans, clumio, coastalinternationalsecurity
 
 ### lever — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 8557 | 3721 |
+| hf-latmay | 8557 | 3733 |
 | feashliaa | 4368 | 47 |
 | kalil | 2375 | 111 |
-| openroles | 2006 | 3 |
+| openroles | 1927 | 3 |
 | commoncrawl | 383 | 10 |
 | outscal | 314 | 12 |
 | jobseek | 198 | 1 |

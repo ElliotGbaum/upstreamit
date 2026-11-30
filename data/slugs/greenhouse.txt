@@ -1728,6 +1728,7 @@ bccnihlh
 bcg
 bcgdv
 bcgdvalumnireferrals
+bchomeloans
 bcifinanceltd
 bcomsolutions
 bcp
@@ -3206,6 +3207,7 @@ clubhousesoftware
 clubmonaco
 clue
 cluedinaps
+clumio
 clutch
 clv
 clydegroup
@@ -3226,6 +3228,7 @@ coactivesystems
 coalition
 coalitionforgreencapital
 coast
+coastalinternationalsecurity
 coastenergy
 coatsink
 cobaltio

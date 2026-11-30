@@ -557,6 +557,7 @@ auxia
 ava-labs
 avala
 avalanchefusion
+avallon
 avantos
 avaprotocol
 avartha
@@ -637,6 +638,7 @@ bastion
 baton
 batoncorporation
 battle-creek-games
+bay
 bayesianhealth
 beach-bum
 beacon
@@ -708,6 +710,7 @@ biofire
 biograph
 bioptimizers
 biorender
+biorender-inc
 bioscope ai
 biostate-ai
 bird
@@ -794,6 +797,7 @@ bolna
 bolt
 bolt-farm
 boltwise
+boltz
 bonfire
 bonfireanalytics
 bookkeeper360
@@ -1332,6 +1336,7 @@ coursecareers
 courtly
 coval
 covenal
+covera-health
 coverbase
 coverdash
 cow-dao
@@ -2081,6 +2086,7 @@ formenergy
 formkitchens
 formsort
 formula
+formulary
 fort
 fort health
 forto
@@ -2135,6 +2141,7 @@ frontapp
 frontcareers
 frontier
 frontier-health
+frontier-radiology
 frontierradiology.com
 frontiersecurity
 frontify
@@ -2241,6 +2248,7 @@ geordieai
 georgian
 get-ivy
 getground
+getpinpoint
 getpluto
 getscope
 getshogun
@@ -2308,6 +2316,7 @@ govsignals
 govwell
 govworx
 gptzero
+gr8-tech
 grabagun
 gradera
 gradia
@@ -2386,6 +2395,7 @@ guild
 gumloop
 h2analytics
 h3x-technologies
+h55
 haast
 haastautonomous
 hackerone
@@ -2418,6 +2428,8 @@ happl
 happyhotel
 happyrobot.ai
 happyscribe.com
+hapticarobotics
+harbor
 hargrove-firm
 harmattan-ai
 harmonic
@@ -2477,6 +2489,7 @@ hellohera
 hellopatient
 hellyeah
 helm-ai
+helmguard
 helogen
 helpscout
 hen-technologies
@@ -2490,6 +2503,7 @@ heron-power
 herondata
 hex
 hexa
+hextronics
 heyjobs
 heymarket
 heymilo
@@ -2609,6 +2623,7 @@ hyperliminal
 hyperlink
 hyperliquid labs
 hyperscale
+hyperscale-power
 hyperscience
 hyperspace
 hyperspell
@@ -2642,6 +2657,8 @@ illumio
 images
 imagineart
 immersivelabs
+immoweb
+immowelt
 immuna
 immunic-therapeutics
 impact-justice
@@ -2752,6 +2769,8 @@ iodine software
 iodinesoftware
 ionlace
 iota-bio
+irbc
+irestore
 iridiumc
 iris
 irissoftwaregroup
@@ -2783,6 +2802,7 @@ jameda
 jampack-ai
 jamssoftware
 jane
+janea-systems
 janitor-ai
 january
 jasper
@@ -2845,6 +2865,7 @@ junction
 junehomes
 juni
 junior
+junip
 junipersquare
 juno
 junto.eu
@@ -2884,8 +2905,10 @@ katana-network
 katapult-labs
 kayak
 kaze club
+keebler-health
 keel
 keeling-labs
+keenable
 keep
 keeper
 keeptruckin
@@ -2964,6 +2987,7 @@ kognity
 koho
 kojo
 kombo
+komodo-claims-us
 kong
 konnected
 kontakt
@@ -3198,6 +3222,7 @@ lpadesignstudios
 lslaw
 ltv
 lua
+lucid-bots
 lucidcomputing
 lucidlink
 lucis
@@ -3230,6 +3255,7 @@ lyra
 lyrahealth
 lyrebird-health
 lyric
+lyzr
 m-kop
 m-kopa
 m13
@@ -3258,6 +3284,7 @@ magnadigital
 magnitude.ai
 mahway
 mai
+maigrate
 maihem
 maincode
 mainshares
@@ -3566,6 +3593,7 @@ mudflap
 mui
 multion
 multiply
+multiplyai
 multiplymii
 multitude insights
 multiverse
@@ -3663,6 +3691,7 @@ netspend-careers-page
 netwealth
 networkright
 neudata
+neuphonic
 neura-robotics-gmbh
 neural-earth
 neuralconcept
@@ -3670,6 +3699,7 @@ neuromorphic-labs
 neurons-lab.com
 neurophos
 neuroscale
+neuverge-tron
 nevis
 nevoya
 new story
@@ -3685,6 +3715,7 @@ newschoolfoods
 newtendermint
 newtonx
 newxel
+nexcade
 nexos-ai
 nextdata
 nextlinklabs
@@ -3928,6 +3959,7 @@ optery
 optimal ai
 optimum
 options-it
+optivolt-labs
 optro
 opus-medical
 opus-training
@@ -3941,6 +3973,7 @@ orbit
 orbital
 orbitalindustries
 orbitalmaterials
+orbithealth
 orblabs
 orby-ai
 orca
@@ -4041,6 +4074,7 @@ paradigm
 paradigm-ai
 paradigm-health
 paradigmai
+paradino
 paradox
 parafin
 paraform
@@ -4089,6 +4123,7 @@ patternlabs
 pave
 pave-power
 pavebank
+pavoi
 pawp
 pax-historia
 paxos
@@ -4157,6 +4192,7 @@ petual
 phantom
 phare
 phare-r1-r37
+pharmacy1sthealth
 pharos
 pharsalus
 phasebiolabs
@@ -4300,6 +4336,7 @@ polymath
 polymr
 polytomic
 polywrap
+pomelo-care
 pomeloinc
 pontosense
 poolside
@@ -4560,6 +4597,7 @@ recharge
 recraft
 recruitingschool
 recurrency
+recursive-superintelligence
 red-gate
 red-oak
 red6
@@ -4741,6 +4779,7 @@ rockyroad.io
 roebling
 rogerhealthcare
 rogo
+roguebeam
 rohlik
 rojointegrations
 rollout
@@ -4833,6 +4872,7 @@ salmon-group
 salonkee
 saltz
 same
+samet-corporation
 sample-healthcare
 sampura
 samsungnext
@@ -4955,6 +4995,7 @@ sentradel
 sentry
 seon
 seqera.io
+seqholdings
 sequen-ai
 sequence
 sequencing
@@ -4984,6 +5025,7 @@ sha384-s1kc3hbebapw2tzoa91q
 shade-inc
 shadeform
 shadow
+shaper
 shapes
 shapr3d
 share
@@ -5216,6 +5258,7 @@ speckle
 specright
 specter
 spector-ai
+speechmatics
 spekit
 spellbook.com
 spellbook.legal
@@ -5251,6 +5294,7 @@ spur
 squad
 squadai
 squadformers
+squadhealth
 squads
 squint.ai
 ssi
@@ -5340,6 +5384,7 @@ strala-ai
 strange-loop-labs
 strategic-growth-partners
 stratum-ai
+stratusgrid
 strava
 stream
 street-diligence
@@ -5366,6 +5411,7 @@ stytch
 subconscious
 subconscious-ai
 sublime-security
+subq
 subsets
 subspace
 substack
@@ -5602,6 +5648,7 @@ terramate
 terranova
 terrarium
 terrestrialbio
+tesonet-global
 tessera-labs
 tesslcareers
 testgorilla
@@ -5674,6 +5721,7 @@ threataware
 threesigma
 threev.ai
 thresh-power
+thri5
 thrill-labs
 thrive-alliance-group
 thrivo-wealth
@@ -5863,6 +5911,7 @@ tydo
 typeos
 typesafe-ai
 typescouts
+tyrabiosciences
 tzafon
 u.s.a
 uberall
@@ -5882,6 +5931,7 @@ unboxrobotics
 unchained.capital
 unchained.work
 uncountable
+uncovr
 underdogio
 unicornpro
 unicourt
@@ -5977,6 +6027,7 @@ vcluster
 vclusterlabs
 vea-connect
 vector
+vectorsolutions
 veda
 veeda-ai
 veev
@@ -6323,6 +6374,7 @@ yumaai
 yupp-ai
 yutori
 yuzu-health
+zable
 zafran-security
 zagaran
 zamp
