@@ -500,6 +500,7 @@ aha
 ahof
 ahrefsjobs
 ai71
+ai71ai
 ai_opt_out_request
 aiaf
 aibot
@@ -4424,6 +4425,7 @@ eamesinstitute
 earli
 earlycareerprograms
 earlycareers
+earlycareers-px
 earlymedical
 earlytalentcerebras
 earnd

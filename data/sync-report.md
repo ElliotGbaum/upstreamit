@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-11-30T21:21:09.316Z
+Run: 2026-12-02T05:43:06.079Z
 
 ## Sources
 
@@ -11,9 +11,9 @@ Run: 2026-11-30T21:21:09.316Z
 | hf-latmay | lever | unchanged | — | — | — |
 | backfill | ashby | fetched | 4174 | 1 | — |
 | workday-repair | workday | fetched | 1402 | 0 | — |
-| openroles | ashby | fetched | 3562 | 0 | `14ed92c` 2026-11-30 |
-| openroles | greenhouse | fetched | 5102 | 1 | `14ed92c` 2026-11-30 |
-| openroles | lever | fetched | 1927 | 0 | `14ed92c` 2026-11-30 |
+| openroles | ashby | unchanged | — | — | — |
+| openroles | greenhouse | unchanged | — | — | — |
+| openroles | lever | unchanged | — | — | — |
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
@@ -26,9 +26,9 @@ Run: 2026-11-30T21:21:09.316Z
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | unchanged | — | — | — |
-| cryptojobs | greenhouse | unchanged | — | — | — |
-| cryptojobs | lever | unchanged | — | — | — |
+| cryptojobs | ashby | fetched | 184 | 204 | `abcd472` 2026-12-01 |
+| cryptojobs | greenhouse | fetched | 98 | 291 | `abcd472` 2026-12-01 |
+| cryptojobs | lever | fetched | 50 | 339 | `abcd472` 2026-12-01 |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -42,18 +42,18 @@ Run: 2026-11-30T21:21:09.316Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | fetched | 332 | 6 | — |
-| wayback | greenhouse | fetched | 6 | 0 | — |
-| wayback | greenhouse | fetched | 14 | 1 | — |
-| wayback | lever | fetched | 0 | 0 | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261129 | — | — | — |
+| wayback | greenhouse | fetched | 7 | 0 | — |
+| wayback | greenhouse | fetched | 16 | 1 | — |
+| wayback | lever | fetched | 2 | 0 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6428 | +52 | -0 | 8627 |
-| greenhouse | 15930 | +3 | -0 | 15986 |
+| ashby | 6428 | +0 | -0 | 8627 |
+| greenhouse | 15932 | +2 | -0 | 15988 |
 | lever | 8753 | +0 | -0 | 8763 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -70,12 +70,10 @@ Run: 2026-11-30T21:21:09.316Z
 | wayback | 2184 | 148 |
 | jobseek | 929 | 7 |
 | outscal | 235 | 8 |
-| cryptojobs | 183 | 2 |
+| cryptojobs | 184 | 2 |
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
-
-Added: avallon, bay, biorender-inc, boltz, covera-health, formulary, frontier-radiology, getpinpoint, gr8-tech, h55, hapticarobotics, harbor, helmguard, hextronics, hyperscale-power, immoweb, immowelt, irbc, irestore, janea-systems, … (52 total)
 
 ### greenhouse — contribution by source
 
@@ -89,10 +87,10 @@ Added: avallon, bay, biorender-inc, boltz, covera-health, formulary, frontier-ra
 | jobseek | 2545 | 23 |
 | outscal | 642 | 20 |
 | openjobsdata | 263 | 0 |
-| wayback | 207 | 13 |
-| cryptojobs | 97 | 0 |
+| wayback | 209 | 14 |
+| cryptojobs | 98 | 1 |
 
-Added: bchomeloans, clumio, coastalinternationalsecurity
+Added: ai71ai, earlycareers-px
 
 ### lever — contribution by source
 
