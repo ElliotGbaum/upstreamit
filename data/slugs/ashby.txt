@@ -2164,6 +2164,7 @@ fundamentalresearchlabs
 fundamentalxr
 fundid
 fundingcircle
+fundingo
 fundwell
 furiosa-ai
 furo

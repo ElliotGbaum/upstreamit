@@ -1259,6 +1259,7 @@ ascendex
 ascendhealthcare
 ascendtogether
 ascentds
+ascentiphysio
 ascenttechnologies
 ascertain
 ascidiantherapeutics
@@ -3805,6 +3806,7 @@ curvehealth
 curveroyaltysystems
 custom-mechanical-solutions
 customcomputerspecialists
+customerfirstjobs
 customerio
 custora
 cutover
@@ -8836,6 +8838,7 @@ memx
 menaconsultant
 mendaerainc
 mendel
+mendelaiforapplications
 menew
 menlosecurity
 mensajerosurbanos
@@ -14552,6 +14555,7 @@ tunetherapeutics
 tunnellconsulting
 tunnellgov
 tuquegames
+turbalabs
 turbineone
 turbo
 turbofish

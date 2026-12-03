@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-02T05:43:06.079Z
+Run: 2026-12-03T10:10:08.085Z
 
 ## Sources
 
@@ -17,18 +17,18 @@ Run: 2026-12-02T05:43:06.079Z
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
-| jobseek | ashby | unchanged | — | — | — |
-| jobseek | greenhouse | unchanged | — | — | — |
-| jobseek | lever | unchanged | — | — | — |
+| jobseek | ashby | fetched | 933 | 7 | `7311ca6` 2026-12-03 |
+| jobseek | greenhouse | fetched | 2551 | 22 | `7311ca6` 2026-12-03 |
+| jobseek | lever | fetched | 201 | 2 | `7311ca6` 2026-12-03 |
 | feashliaa | ashby | unchanged | — | — | — |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | fetched | 184 | 204 | `abcd472` 2026-12-01 |
-| cryptojobs | greenhouse | fetched | 98 | 291 | `abcd472` 2026-12-01 |
-| cryptojobs | lever | fetched | 50 | 339 | `abcd472` 2026-12-01 |
+| cryptojobs | ashby | fetched | 186 | 205 | `3b51cfd` 2026-12-02 |
+| cryptojobs | greenhouse | fetched | 98 | 294 | `3b51cfd` 2026-12-02 |
+| cryptojobs | lever | fetched | 50 | 342 | `3b51cfd` 2026-12-02 |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -42,18 +42,18 @@ Run: 2026-12-02T05:43:06.079Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261129 | — | — | — |
-| wayback | greenhouse | fetched | 7 | 0 | — |
-| wayback | greenhouse | fetched | 16 | 1 | — |
-| wayback | lever | fetched | 2 | 0 | — |
+| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261129 | — | — | — |
+| wayback | greenhouse | fetched | 15 | 0 | — |
+| wayback | greenhouse | fetched | 22 | 1 | — |
+| wayback | lever | fetched | 6 | 1 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6428 | +0 | -0 | 8627 |
-| greenhouse | 15932 | +2 | -0 | 15988 |
+| ashby | 6429 | +1 | -0 | 8628 |
+| greenhouse | 15936 | +4 | -0 | 15992 |
 | lever | 8753 | +0 | -0 | 8763 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -68,12 +68,14 @@ Run: 2026-12-02T05:43:06.079Z
 | openroles | 3562 | 44 |
 | feashliaa | 3161 | 4 |
 | wayback | 2184 | 148 |
-| jobseek | 929 | 7 |
+| jobseek | 933 | 7 |
 | outscal | 235 | 8 |
-| cryptojobs | 184 | 2 |
+| cryptojobs | 186 | 3 |
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
+
+Added: fundingo
 
 ### greenhouse — contribution by source
 
@@ -84,13 +86,13 @@ Run: 2026-12-02T05:43:06.079Z
 | commoncrawl | 7651 | 301 |
 | kalil | 7360 | 298 |
 | openroles | 5102 | 41 |
-| jobseek | 2545 | 23 |
+| jobseek | 2551 | 24 |
 | outscal | 642 | 20 |
 | openjobsdata | 263 | 0 |
-| wayback | 209 | 14 |
+| wayback | 212 | 17 |
 | cryptojobs | 98 | 1 |
 
-Added: ai71ai, earlycareers-px
+Added: ascentiphysio, customerfirstjobs, mendelaiforapplications, turbalabs
 
 ### lever — contribution by source
 
@@ -102,9 +104,9 @@ Added: ai71ai, earlycareers-px
 | openroles | 1927 | 3 |
 | commoncrawl | 383 | 10 |
 | outscal | 314 | 12 |
-| jobseek | 198 | 1 |
+| jobseek | 201 | 1 |
 | cryptojobs | 50 | 0 |
-| wayback | 37 | 0 |
+| wayback | 38 | 0 |
 | openjobsdata | 11 | 0 |
 
 ### workday — contribution by source
