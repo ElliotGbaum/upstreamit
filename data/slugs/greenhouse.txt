@@ -5750,7 +5750,6 @@ gcihealth
 gcmgrosvenor
 gdbatfjcprequalified
 gdmc
-gdpr
 gds
 gearbox
 gearboxquebec
@@ -6175,7 +6174,6 @@ greatwindowsservices
 greca
 greenbits
 greenbrookmedical
-greencubesandbox
 greenfields
 greenhouse
 greenhouse_verified.svg
@@ -6954,7 +6952,6 @@ imatchative
 imbibeinc
 imbue
 imc
-imcsandbox33
 imgur
 imi
 immensesimulations
@@ -8865,7 +8862,6 @@ mercury
 mercuryhealthcarecareers
 mercyforanimals
 merge
-mergeapiintegrationsandbox
 mergeworld
 meridian
 meridianpartners
@@ -13906,7 +13902,6 @@ tessellinc
 tessera
 tesseract
 tesseratherapeutics
-test1
 testboard
 testcanonical123
 testcompany
@@ -14094,7 +14089,6 @@ theskimm
 thesocialhub
 thesocompany
 thesourcery
-thestatusnetwork
 theswiftgroup
 thetakenseat
 thethinktank

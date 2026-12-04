@@ -3925,7 +3925,6 @@ jobin
 jobs.ashbyhq.com
 jobs.lever.co
 jobscan-2
-jobvite
 jockmkt
 joe.coffee
 joebiden
@@ -4343,7 +4342,6 @@ lever-for-change
 leverdemo
 leverdemo-8
 leverdemo193
-leverdemo50000
 leverdemo93321
 leverdemo956
 leveredge

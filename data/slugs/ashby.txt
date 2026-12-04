@@ -397,6 +397,7 @@ arcade-ai
 arcadeai
 arcanum
 arceus
+arcfront
 arch
 arch-solutions
 arch.co
@@ -798,6 +799,7 @@ bolt
 bolt-farm
 boltwise
 boltz
+bondora
 bonfire
 bonfireanalytics
 bookkeeper360
@@ -1148,6 +1150,7 @@ close
 closetamerica
 closingtheory
 cloud9
+cloudbees
 cloudkitchens
 cloudscaler
 cloudthread
@@ -1187,6 +1190,7 @@ coframe
 cogent-security
 cognita-imaging
 cognition
+cognito-therapeutics
 cohen-immigration-law
 cohere
 cohort
@@ -1244,6 +1248,7 @@ compound-eye
 compoundcontentstudio
 compresr
 compscience
+compute-desk
 compyl
 comstruct
 comulate
@@ -1627,6 +1632,7 @@ drcomfort
 dreamhq
 dreamthree
 dressly
+drivewealth
 drogue
 dropyacht
 droyd
@@ -1738,6 +1744,7 @@ elorian-ai-inc
 elveo
 elyos
 ema
+emagine
 emanate
 embeddable
 embedding-vc
@@ -1798,6 +1805,7 @@ epianeuro
 epidemic-sound
 episteme
 epistemix
+epochal
 eppo
 epsilon-health
 equal-ventures
@@ -1975,6 +1983,7 @@ firebirdmusic
 firecrawl
 firetiger
 firewall
+firewallaction
 fireworks
 fireworks.ai
 firmable
@@ -2178,6 +2187,7 @@ future-find
 futureaudioworkshop
 futurefitai
 futurehouse
+futuremedia
 futureworks
 futurice
 futuru.ai
@@ -2473,6 +2483,7 @@ healthtech-1
 heart-and-soil
 hearth
 hearth-ai
+heaviside
 hebbia-ai
 hedge
 hedra
@@ -2523,6 +2534,7 @@ hightouch-inc
 hiive
 hike-medical
 hilberts
+hillclimb
 hims-and-hers
 himsandhers
 hinge-health
@@ -2581,6 +2593,7 @@ howly
 hoxhunt
 hoxtonfarms
 hoyoverse
+hozah
 hqo
 hrs
 hrt
@@ -3357,6 +3370,7 @@ maven
 maven-agi
 maverickbiometals
 mavericks
+mavria
 maxhome
 maxima
 maxima-consulting
@@ -3599,6 +3613,7 @@ multiplymii
 multitude insights
 multiverse
 multivmlabs
+mundo-ai
 munich-electrification
 mural
 muse
@@ -4049,6 +4064,7 @@ pahdo
 paid
 paires
 paireyewear
+pairs
 pairtu
 palette-media
 palettelabs
@@ -4106,6 +4122,7 @@ partisiablockchain
 partly.com
 partsbase
 partyhat
+pasito
 passage
 passagehealth
 passes
@@ -4164,6 +4181,7 @@ peopleloop
 peoplepath
 peopleup
 peppr
+percents
 percepta
 perceptron
 perchwell
@@ -4508,6 +4526,7 @@ quantexa
 quantilehealth
 quantstamp
 quantum
+quantumdiamonds
 quantumleap.education
 quantware
 quarks-tech
@@ -4518,6 +4537,7 @@ quicknode
 quilter
 quindar
 quintess-ai
+quizlet-inc
 qumulo
 quo
 quora
@@ -4931,6 +4951,7 @@ scope-labs
 scoreplay
 scorewarrior
 scout
+scout-ai
 scrapybara
 scratchpad
 screenverse
@@ -4971,6 +4992,7 @@ seifoundation
 seis
 seismic-change.com
 sekai
+sela
 select-labs
 selectstar
 sellerx
@@ -5324,6 +5346,7 @@ standinsurance
 stanza
 starbridge
 starfish-space-inc
+starforge
 stargate-foundation
 starknetfoundation
 starlight
@@ -5725,6 +5748,7 @@ thresh-power
 thri5
 thrill-labs
 thrive-alliance-group
+thrive-roofing-co
 thrivo-wealth
 thumbtack
 thundercompute
@@ -6069,6 +6093,7 @@ vertical-aerospace
 verticalsemi
 vertice
 verto
+vesoma
 vessev
 vessl-ai
 vesta
