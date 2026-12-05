@@ -1169,6 +1169,7 @@ coactive
 coalesce
 coastal
 coastal-carbon
+cobaltid
 cobot
 cococart
 cocodelivery
@@ -1205,6 +1206,7 @@ collider
 collinear-ai
 colonist
 color-health
+colossal
 column
 columntax
 comand-ai
@@ -1394,6 +1396,7 @@ cuesta-partners
 cultivatechain
 cultureai
 curated
+curie
 current-advisors
 currentsurgical
 curri
@@ -1689,6 +1692,7 @@ ecolectro
 ecosia.org
 edaclabs
 edge-node-ventures
+edge-runner
 edgesource corporation
 edgetier.com
 edia
@@ -2576,6 +2580,7 @@ hooglee
 hook
 hookmusic
 hooli
+hoopla
 hopae
 hoplynk
 hopper
@@ -2912,6 +2917,7 @@ kandou-ai
 kanmon
 kantiv
 kantoko
+kapa-ai
 karman industries
 kastle
 katana
@@ -2949,6 +2955,7 @@ kiki
 kikoff
 kiln.fi
 kilocode
+kiloforge
 kimarutalent
 kin
 kindred
@@ -3321,6 +3328,7 @@ maniac
 manifest-law
 manifest-os
 manifest.json
+manifold-industries
 mantle
 manufactured
 manusai
@@ -3665,6 +3673,7 @@ ncontracts
 ndeavour
 near
 neara
+nebari
 nebula lab
 nebulock
 nebuly
@@ -4777,6 +4786,7 @@ rivertechnologies
 rivet
 rivia
 rivianvw.tech
+rivora
 riza
 rize
 rnrs.solutions
@@ -5115,6 +5125,7 @@ simular
 sine engineering
 singu
 singular
+singulate
 sintra
 sio-logistics
 sirius
@@ -5145,6 +5156,7 @@ skelar-platform
 sketch
 sketchbox
 sketchpro
+skiffra-ai
 skilljar
 skillz
 skimmer
@@ -5840,6 +5852,7 @@ traversal
 traverse
 trawa
 tray-ai
+trayd
 traysar
 tread
 treasure
@@ -6315,6 +6328,7 @@ won.ai
 wonderbly.com
 wonderful
 wonderly
+wonderproxy
 woodhouse-academy
 wordly.ai careers
 wordsmith
