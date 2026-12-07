@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-06T17:02:52.312Z
+Run: 2026-12-07T21:48:14.238Z
 
 ## Sources
 
@@ -12,14 +12,14 @@ Run: 2026-12-06T17:02:52.312Z
 | backfill | ashby | fetched | 4174 | 1 | — |
 | workday-repair | workday | fetched | 1402 | 0 | — |
 | openroles | ashby | unchanged | — | — | — |
-| openroles | greenhouse | unchanged | — | — | — |
-| openroles | lever | unchanged | — | — | — |
+| openroles | greenhouse | fetched | 5125 | 1 | `b17b409` 2026-12-07 |
+| openroles | lever | fetched | 1900 | 0 | `b17b409` 2026-12-07 |
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
-| jobseek | ashby | fetched | 933 | 7 | `a943877` 2026-12-06 |
-| jobseek | greenhouse | fetched | 2550 | 22 | `a943877` 2026-12-06 |
-| jobseek | lever | fetched | 201 | 2 | `a943877` 2026-12-06 |
+| jobseek | ashby | unchanged | — | — | — |
+| jobseek | greenhouse | unchanged | — | — | — |
+| jobseek | lever | unchanged | — | — | — |
 | feashliaa | ashby | unchanged | — | — | — |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
@@ -42,10 +42,10 @@ Run: 2026-12-06T17:02:52.312Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
-| wayback | greenhouse | fetched | 3 | 0 | — |
-| wayback | greenhouse | fetched | 21 | 2 | — |
-| wayback | lever | fetched | 1 | 0 | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
+| wayback | greenhouse | fetched | 0 | 0 | — |
+| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261205) | — | — | — |
+| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261205) | — | — | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
@@ -53,7 +53,7 @@ Run: 2026-12-06T17:02:52.312Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6468 | +0 | -0 | 8665 |
-| greenhouse | 16197 | +0 | -0 | 16255 |
+| greenhouse | 16198 | +1 | -0 | 16256 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -79,25 +79,27 @@ Run: 2026-12-06T17:02:52.312Z
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4287 |
+| hf-latmay | 14756 | 4269 |
 | feashliaa | 8333 | 146 |
 | commoncrawl | 7651 | 287 |
 | kalil | 7347 | 271 |
-| openroles | 5102 | 39 |
+| openroles | 5125 | 40 |
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
 | openjobsdata | 263 | 0 |
 | wayback | 215 | 17 |
 | cryptojobs | 98 | 1 |
 
+Added: mofilm
+
 ### lever — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 8886 | 4046 |
+| hf-latmay | 8886 | 4048 |
 | feashliaa | 4368 | 32 |
 | kalil | 2368 | 108 |
-| openroles | 1927 | 2 |
+| openroles | 1900 | 2 |
 | commoncrawl | 383 | 9 |
 | outscal | 314 | 12 |
 | jobseek | 201 | 1 |
