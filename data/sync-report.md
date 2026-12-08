@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-07T21:48:14.238Z
+Run: 2026-12-08T20:20:35.659Z
 
 ## Sources
 
@@ -12,8 +12,8 @@ Run: 2026-12-07T21:48:14.238Z
 | backfill | ashby | fetched | 4174 | 1 | — |
 | workday-repair | workday | fetched | 1402 | 0 | — |
 | openroles | ashby | unchanged | — | — | — |
-| openroles | greenhouse | fetched | 5125 | 1 | `b17b409` 2026-12-07 |
-| openroles | lever | fetched | 1900 | 0 | `b17b409` 2026-12-07 |
+| openroles | greenhouse | unchanged | — | — | — |
+| openroles | lever | unchanged | — | — | — |
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
@@ -43,9 +43,9 @@ Run: 2026-12-07T21:48:14.238Z
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
-| wayback | greenhouse | fetched | 0 | 0 | — |
-| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261205) | — | — | — |
-| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261205) | — | — | — |
+| wayback | greenhouse | fetched | 17 | 1 | — |
+| wayback | greenhouse | fetched | 36 | 1 | — |
+| wayback | lever | fetched | 13 | 1 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
@@ -53,7 +53,7 @@ Run: 2026-12-07T21:48:14.238Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6468 | +0 | -0 | 8665 |
-| greenhouse | 16198 | +1 | -0 | 16256 |
+| greenhouse | 16201 | +3 | -0 | 16259 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -87,10 +87,10 @@ Run: 2026-12-07T21:48:14.238Z
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
 | openjobsdata | 263 | 0 |
-| wayback | 215 | 17 |
+| wayback | 223 | 20 |
 | cryptojobs | 98 | 1 |
 
-Added: mofilm
+Added: acmeeu, macapital, vccpspain
 
 ### lever — contribution by source
 
@@ -104,7 +104,7 @@ Added: mofilm
 | outscal | 314 | 12 |
 | jobseek | 201 | 1 |
 | cryptojobs | 50 | 0 |
-| wayback | 39 | 0 |
+| wayback | 42 | 0 |
 | openjobsdata | 11 | 0 |
 
 ### workday — contribution by source
