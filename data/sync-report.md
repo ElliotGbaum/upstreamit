@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-08T20:20:35.659Z
+Run: 2026-12-09T23:23:55.870Z
 
 ## Sources
 
@@ -42,10 +42,10 @@ Run: 2026-12-08T20:20:35.659Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
-| wayback | greenhouse | fetched | 17 | 1 | — |
-| wayback | greenhouse | fetched | 36 | 1 | — |
-| wayback | lever | fetched | 13 | 1 | — |
+| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
+| wayback | greenhouse | fetched | 19 | 1 | — |
+| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261207) | — | — | — |
+| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261207) | — | — | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
@@ -53,7 +53,7 @@ Run: 2026-12-08T20:20:35.659Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6468 | +0 | -0 | 8665 |
-| greenhouse | 16201 | +3 | -0 | 16259 |
+| greenhouse | 16201 | +0 | -0 | 16259 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -82,15 +82,13 @@ Run: 2026-12-08T20:20:35.659Z
 | hf-latmay | 14756 | 4269 |
 | feashliaa | 8333 | 146 |
 | commoncrawl | 7651 | 287 |
-| kalil | 7347 | 271 |
+| kalil | 7347 | 270 |
 | openroles | 5125 | 40 |
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
 | openjobsdata | 263 | 0 |
-| wayback | 223 | 20 |
+| wayback | 225 | 20 |
 | cryptojobs | 98 | 1 |
-
-Added: acmeeu, macapital, vccpspain
 
 ### lever — contribution by source
 
