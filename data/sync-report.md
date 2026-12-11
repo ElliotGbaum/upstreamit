@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-09T23:23:55.870Z
+Run: 2026-12-11T01:29:17.665Z
 
 ## Sources
 
@@ -43,8 +43,8 @@ Run: 2026-12-09T23:23:55.870Z
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
-| wayback | greenhouse | fetched | 19 | 1 | — |
-| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261207) | — | — | — |
+| wayback | greenhouse | fetched | 18 | 1 | — |
+| wayback | greenhouse | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261207 | — | — | — |
 | wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261207) | — | — | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
