@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-11T01:29:17.665Z
+Run: 2026-12-12T01:27:26.942Z
 
 ## Sources
 
@@ -26,9 +26,9 @@ Run: 2026-12-11T01:29:17.665Z
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | unchanged | — | — | — |
-| cryptojobs | greenhouse | unchanged | — | — | — |
-| cryptojobs | lever | unchanged | — | — | — |
+| cryptojobs | ashby | fetched | 186 | 205 | `950861e` 2026-12-11 |
+| cryptojobs | greenhouse | fetched | 98 | 294 | `950861e` 2026-12-11 |
+| cryptojobs | lever | fetched | 50 | 342 | `950861e` 2026-12-11 |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -42,10 +42,10 @@ Run: 2026-12-11T01:29:17.665Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
-| wayback | greenhouse | fetched | 18 | 1 | — |
-| wayback | greenhouse | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261207 | — | — | — |
-| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261207) | — | — | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261203 | — | — | — |
+| wayback | greenhouse | fetched | 9 | 0 | — |
+| wayback | greenhouse | fetched | 92 | 1 | — |
+| wayback | lever | fetched | 10 | 1 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
@@ -53,7 +53,7 @@ Run: 2026-12-11T01:29:17.665Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6468 | +0 | -0 | 8665 |
-| greenhouse | 16201 | +0 | -0 | 16259 |
+| greenhouse | 16202 | +1 | -0 | 16260 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 11944 | +0 | -0 | 12912 |
 
@@ -82,13 +82,15 @@ Run: 2026-12-11T01:29:17.665Z
 | hf-latmay | 14756 | 4269 |
 | feashliaa | 8333 | 146 |
 | commoncrawl | 7651 | 287 |
-| kalil | 7347 | 270 |
+| kalil | 7347 | 269 |
 | openroles | 5125 | 40 |
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
 | openjobsdata | 263 | 0 |
-| wayback | 225 | 20 |
+| wayback | 250 | 21 |
 | cryptojobs | 98 | 1 |
+
+Added: omiocorp
 
 ### lever — contribution by source
 
@@ -102,7 +104,7 @@ Run: 2026-12-11T01:29:17.665Z
 | outscal | 314 | 12 |
 | jobseek | 201 | 1 |
 | cryptojobs | 50 | 0 |
-| wayback | 42 | 0 |
+| wayback | 43 | 0 |
 | openjobsdata | 11 | 0 |
 
 ### workday — contribution by source
