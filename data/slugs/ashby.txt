@@ -819,6 +819,7 @@ boost_xyz
 boosters
 boostly
 bootloop
+boredm
 botanictonics
 boulder-care
 boulevard
@@ -848,6 +849,7 @@ breadwinner
 breaker
 breakmark
 bree
+breeze
 brelle
 brellium
 brettonai
@@ -1268,6 +1270,7 @@ comun
 conception
 concourse
 concoursetech
+concurrence
 condor-software
 conduct
 conductor
@@ -1387,6 +1390,7 @@ crosby
 crossjoin-solutions
 crosswire
 crowdz
+crucibl
 cruisebound
 crunchbase
 crunchdao
@@ -1831,6 +1835,7 @@ epistemix
 epochal
 eppo
 epsilon-health
+epsilonasi
 equal-ventures
 equal1
 equall
@@ -2246,6 +2251,7 @@ garden
 gardens
 gather
 gc-ai
+gdi
 gearset
 gecko-robotics
 gelato
@@ -2472,6 +2478,7 @@ happyrobot.ai
 happyscribe.com
 hapticarobotics
 harbor
+hargrove
 hargrove-firm
 harmattan-ai
 harmonic
@@ -3060,6 +3067,7 @@ kranz-consulting
 krea
 krepling
 krew
+kronus
 kubera-health
 kueski
 kunin
@@ -3071,6 +3079,7 @@ kyanhealth
 kymathera
 kyp
 kyra
+kyrall
 labhouse
 ladder
 laelaps
@@ -5575,6 +5584,7 @@ swarmia
 sweatpals
 sweedpos.com
 sweep
+sweetspot
 swishbreaks
 switchboard
 switchboard-foundation
@@ -5770,6 +5780,7 @@ the apex project
 the browser company
 the job sauce
 the zebra
+the-cason-group
 the-cyber-health-company
 the-exploration-company
 the-flex
