@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-15T04:59:10.022Z
+Run: 2026-12-16T03:41:18.973Z
 
 ## Sources
 
@@ -11,12 +11,12 @@ Run: 2026-12-15T04:59:10.022Z
 | hf-latmay | lever | fetched | 8886 | 175992 | — |
 | backfill | ashby | fetched | 4174 | 1 | — |
 | workday-repair | workday | fetched | 1402 | 0 | — |
-| openroles | ashby | fetched | 3529 | 0 | `66da252` 2026-12-14 |
-| openroles | greenhouse | fetched | 5280 | 1 | `66da252` 2026-12-14 |
-| openroles | lever | fetched | 1879 | 0 | `66da252` 2026-12-14 |
-| kalil | ashby | fetched | 4171 | 1 | `88ab36c` 2026-12-14 |
-| kalil | greenhouse | fetched | 7347 | 1 | `a1df70f` 2026-12-14 |
-| kalil | lever | fetched | 2368 | 1 | `b7ad99e` 2026-12-14 |
+| openroles | ashby | unchanged | — | — | — |
+| openroles | greenhouse | unchanged | — | — | — |
+| openroles | lever | unchanged | — | — | — |
+| kalil | ashby | fetched | 4172 | 1 | `2cbbf54` 2026-12-16 |
+| kalil | greenhouse | fetched | 7346 | 1 | `5aacc04` 2026-12-15 |
+| kalil | lever | unchanged | — | — | — |
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
 | jobseek | lever | unchanged | — | — | — |
@@ -26,9 +26,9 @@ Run: 2026-12-15T04:59:10.022Z
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | unchanged | — | — | — |
-| cryptojobs | greenhouse | unchanged | — | — | — |
-| cryptojobs | lever | unchanged | — | — | — |
+| cryptojobs | ashby | fetched | 186 | 207 | `04925b2` 2026-12-15 |
+| cryptojobs | greenhouse | fetched | 98 | 296 | `04925b2` 2026-12-15 |
+| cryptojobs | lever | fetched | 50 | 344 | `04925b2` 2026-12-15 |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -42,18 +42,18 @@ Run: 2026-12-15T04:59:10.022Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | fetched | 506 | 8 | — |
-| wayback | greenhouse | fetched | 6 | 1 | — |
-| wayback | greenhouse | fetched | 22 | 1 | — |
-| wayback | lever | fetched | 3 | 1 | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
+| wayback | greenhouse | fetched | 4 | 0 | — |
+| wayback | greenhouse | fetched | 11 | 1 | — |
+| wayback | lever | fetched | 2 | 0 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6545 | +11 | -0 | 8742 |
-| greenhouse | 16217 | +18 | -3 | 16278 |
+| ashby | 6546 | +1 | -0 | 8743 |
+| greenhouse | 16218 | +1 | -0 | 16279 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -64,7 +64,7 @@ Run: 2026-12-15T04:59:10.022Z
 | hf-latmay | 5736 | 694 |
 | commoncrawl | 4216 | 30 |
 | backfill | 4174 | 16 |
-| kalil | 4171 | 4 |
+| kalil | 4172 | 5 |
 | openroles | 3529 | 40 |
 | feashliaa | 3161 | 4 |
 | wayback | 2775 | 248 |
@@ -75,16 +75,16 @@ Run: 2026-12-15T04:59:10.022Z
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
 
-Added: boredm, breeze, concurrence, crucibl, epsilonasi, gdi, hargrove, kronus, kyrall, sweetspot, the-cason-group
+Added: realremaxgroup
 
 ### greenhouse — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4191 |
+| hf-latmay | 14756 | 4192 |
 | feashliaa | 8333 | 141 |
 | commoncrawl | 7651 | 286 |
-| kalil | 7347 | 269 |
+| kalil | 7346 | 270 |
 | openroles | 5280 | 54 |
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
@@ -92,9 +92,7 @@ Added: boredm, breeze, concurrence, crucibl, epsilonasi, gdi, hargrove, kronus, 
 | wayback | 257 | 21 |
 | cryptojobs | 98 | 1 |
 
-Added: akiliinteractive, alliancecollegereadypublicschools, auditboard, boostercareers, bottlerocket, braineffectjobse, circuitlivingfit, citrin, cured, europafusion, vector, velocity, xdelivery, xnorai, xscionsolutions, y42, yarasmallholders, yerbabuenaguidepostmontessori
-
-Removed: bchomeloans, clumio, coastalinternationalsecurity
+Added: vizmedia
 
 ### lever — contribution by source
 
