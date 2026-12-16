@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-16T03:41:18.973Z
+Run: 2026-12-16T18:53:43.001Z
 
 ## Sources
 
@@ -14,8 +14,8 @@ Run: 2026-12-16T03:41:18.973Z
 | openroles | ashby | unchanged | — | — | — |
 | openroles | greenhouse | unchanged | — | — | — |
 | openroles | lever | unchanged | — | — | — |
-| kalil | ashby | fetched | 4172 | 1 | `2cbbf54` 2026-12-16 |
-| kalil | greenhouse | fetched | 7346 | 1 | `5aacc04` 2026-12-15 |
+| kalil | ashby | unchanged | — | — | — |
+| kalil | greenhouse | fetched | 7354 | 1 | `6984983` 2026-12-16 |
 | kalil | lever | unchanged | — | — | — |
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
@@ -26,9 +26,9 @@ Run: 2026-12-16T03:41:18.973Z
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | fetched | 186 | 207 | `04925b2` 2026-12-15 |
-| cryptojobs | greenhouse | fetched | 98 | 296 | `04925b2` 2026-12-15 |
-| cryptojobs | lever | fetched | 50 | 344 | `04925b2` 2026-12-15 |
+| cryptojobs | ashby | fetched | 192 | 228 | `f763d24` 2026-12-16 |
+| cryptojobs | greenhouse | fetched | 106 | 315 | `f763d24` 2026-12-16 |
+| cryptojobs | lever | fetched | 51 | 370 | `f763d24` 2026-12-16 |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -42,18 +42,18 @@ Run: 2026-12-16T03:41:18.973Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
-| wayback | greenhouse | fetched | 4 | 0 | — |
-| wayback | greenhouse | fetched | 11 | 1 | — |
-| wayback | lever | fetched | 2 | 0 | — |
+| wayback | ashby | skipped — HTTP 502 Bad Gateway for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
+| wayback | greenhouse | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261215 | — | — | — |
+| wayback | greenhouse | fetched | 12 | 1 | — |
+| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261215) | — | — | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6546 | +1 | -0 | 8743 |
-| greenhouse | 16218 | +1 | -0 | 16279 |
+| ashby | 6546 | +0 | -0 | 8743 |
+| greenhouse | 16227 | +9 | -0 | 16288 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -70,29 +70,27 @@ Run: 2026-12-16T03:41:18.973Z
 | wayback | 2775 | 248 |
 | jobseek | 933 | 7 |
 | outscal | 235 | 8 |
-| cryptojobs | 186 | 1 |
+| cryptojobs | 192 | 1 |
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
-
-Added: realremaxgroup
 
 ### greenhouse — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4192 |
+| hf-latmay | 14756 | 4191 |
 | feashliaa | 8333 | 141 |
 | commoncrawl | 7651 | 286 |
-| kalil | 7346 | 270 |
+| kalil | 7354 | 278 |
 | openroles | 5280 | 54 |
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
 | openjobsdata | 263 | 0 |
-| wayback | 257 | 21 |
-| cryptojobs | 98 | 1 |
+| wayback | 260 | 21 |
+| cryptojobs | 106 | 2 |
 
-Added: vizmedia
+Added: nexaminds, sectoralarmfrance, sectoralarmgroup, sectoralarmitaly, sectoralarmnorway, sectoralarmportugal, sectoralarmspain, sectoralarmsweden, wavelifesciencesusainc
 
 ### lever — contribution by source
 
@@ -105,7 +103,7 @@ Added: vizmedia
 | commoncrawl | 383 | 9 |
 | outscal | 314 | 12 |
 | jobseek | 201 | 1 |
-| cryptojobs | 50 | 0 |
+| cryptojobs | 51 | 0 |
 | wayback | 43 | 0 |
 | openjobsdata | 11 | 0 |
 

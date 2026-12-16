@@ -9756,6 +9756,7 @@ newtone
 newtonresearch
 newviews
 nex
+nexaminds
 nexamp
 nexgencloud
 nexhealth
@@ -12566,6 +12567,13 @@ secret123
 secretariatadvisorsllc
 secretescapes
 secretrobotcompany
+sectoralarmfrance
+sectoralarmgroup
+sectoralarmitaly
+sectoralarmnorway
+sectoralarmportugal
+sectoralarmspain
+sectoralarmsweden
 secturasoft
 secure
 securevision
@@ -15572,6 +15580,7 @@ watershedclimate
 watersystemsconsulting
 watsonsfriendsah
 waveapp
+wavelifesciencesusainc
 wavelo
 wavemaker
 wavemm
