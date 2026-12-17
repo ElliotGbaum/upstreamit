@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-16T18:53:43.001Z
+Run: 2026-12-17T15:01:29.231Z
 
 ## Sources
 
@@ -15,7 +15,7 @@ Run: 2026-12-16T18:53:43.001Z
 | openroles | greenhouse | unchanged | — | — | — |
 | openroles | lever | unchanged | — | — | — |
 | kalil | ashby | unchanged | — | — | — |
-| kalil | greenhouse | fetched | 7354 | 1 | `6984983` 2026-12-16 |
+| kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
@@ -26,9 +26,9 @@ Run: 2026-12-16T18:53:43.001Z
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | fetched | 192 | 228 | `f763d24` 2026-12-16 |
-| cryptojobs | greenhouse | fetched | 106 | 315 | `f763d24` 2026-12-16 |
-| cryptojobs | lever | fetched | 51 | 370 | `f763d24` 2026-12-16 |
+| cryptojobs | ashby | unchanged | — | — | — |
+| cryptojobs | greenhouse | unchanged | — | — | — |
+| cryptojobs | lever | unchanged | — | — | — |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -42,10 +42,10 @@ Run: 2026-12-16T18:53:43.001Z
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 502 Bad Gateway for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
-| wayback | greenhouse | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261215 | — | — | — |
-| wayback | greenhouse | fetched | 12 | 1 | — |
-| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261215) | — | — | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
+| wayback | greenhouse | fetched | 3 | 0 | — |
+| wayback | greenhouse | fetched | 21 | 1 | — |
+| wayback | lever | fetched | 4 | 1 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
@@ -53,7 +53,7 @@ Run: 2026-12-16T18:53:43.001Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6546 | +0 | -0 | 8743 |
-| greenhouse | 16227 | +9 | -0 | 16288 |
+| greenhouse | 16227 | +0 | -0 | 16288 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -87,10 +87,8 @@ Run: 2026-12-16T18:53:43.001Z
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
 | openjobsdata | 263 | 0 |
-| wayback | 260 | 21 |
+| wayback | 263 | 21 |
 | cryptojobs | 106 | 2 |
-
-Added: nexaminds, sectoralarmfrance, sectoralarmgroup, sectoralarmitaly, sectoralarmnorway, sectoralarmportugal, sectoralarmspain, sectoralarmsweden, wavelifesciencesusainc
 
 ### lever — contribution by source
 
