@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-17T15:01:29.231Z
+Run: 2026-12-18T14:57:50.477Z
 
 ## Sources
 
@@ -17,18 +17,18 @@ Run: 2026-12-17T15:01:29.231Z
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
-| jobseek | ashby | unchanged | — | — | — |
-| jobseek | greenhouse | unchanged | — | — | — |
-| jobseek | lever | unchanged | — | — | — |
+| jobseek | ashby | fetched | 933 | 7 | `bc84785` 2026-12-18 |
+| jobseek | greenhouse | fetched | 2550 | 22 | `bc84785` 2026-12-18 |
+| jobseek | lever | fetched | 201 | 2 | `bc84785` 2026-12-18 |
 | feashliaa | ashby | unchanged | — | — | — |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | unchanged | — | — | — |
-| cryptojobs | greenhouse | unchanged | — | — | — |
-| cryptojobs | lever | unchanged | — | — | — |
+| cryptojobs | ashby | fetched | 193 | 228 | `6cb70a0` 2026-12-18 |
+| cryptojobs | greenhouse | fetched | 106 | 316 | `6cb70a0` 2026-12-18 |
+| cryptojobs | lever | fetched | 51 | 371 | `6cb70a0` 2026-12-18 |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -43,9 +43,9 @@ Run: 2026-12-17T15:01:29.231Z
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
-| wayback | greenhouse | fetched | 3 | 0 | — |
+| wayback | greenhouse | fetched | 8 | 0 | — |
 | wayback | greenhouse | fetched | 21 | 1 | — |
-| wayback | lever | fetched | 4 | 1 | — |
+| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261216) | — | — | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
@@ -53,7 +53,7 @@ Run: 2026-12-17T15:01:29.231Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6546 | +0 | -0 | 8743 |
-| greenhouse | 16227 | +0 | -0 | 16288 |
+| greenhouse | 16228 | +1 | -0 | 16289 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -70,7 +70,7 @@ Run: 2026-12-17T15:01:29.231Z
 | wayback | 2775 | 248 |
 | jobseek | 933 | 7 |
 | outscal | 235 | 8 |
-| cryptojobs | 192 | 1 |
+| cryptojobs | 193 | 1 |
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
@@ -86,9 +86,11 @@ Run: 2026-12-17T15:01:29.231Z
 | openroles | 5280 | 54 |
 | jobseek | 2550 | 24 |
 | outscal | 642 | 19 |
+| wayback | 264 | 22 |
 | openjobsdata | 263 | 0 |
-| wayback | 263 | 21 |
 | cryptojobs | 106 | 2 |
+
+Added: eslfaceitgrouplimited
 
 ### lever — contribution by source
 
