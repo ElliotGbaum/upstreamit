@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-18T14:57:50.477Z
+Run: 2026-12-19T14:04:11.291Z
 
 ## Sources
 
@@ -17,35 +17,35 @@ Run: 2026-12-18T14:57:50.477Z
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
-| jobseek | ashby | fetched | 933 | 7 | `bc84785` 2026-12-18 |
-| jobseek | greenhouse | fetched | 2550 | 22 | `bc84785` 2026-12-18 |
-| jobseek | lever | fetched | 201 | 2 | `bc84785` 2026-12-18 |
+| jobseek | ashby | unchanged | — | — | — |
+| jobseek | greenhouse | unchanged | — | — | — |
+| jobseek | lever | unchanged | — | — | — |
 | feashliaa | ashby | unchanged | — | — | — |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | fetched | 193 | 228 | `6cb70a0` 2026-12-18 |
-| cryptojobs | greenhouse | fetched | 106 | 316 | `6cb70a0` 2026-12-18 |
-| cryptojobs | lever | fetched | 51 | 371 | `6cb70a0` 2026-12-18 |
+| cryptojobs | ashby | unchanged | — | — | — |
+| cryptojobs | greenhouse | unchanged | — | — | — |
+| cryptojobs | lever | unchanged | — | — | — |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
 | openjobsdata | ashby | unchanged | — | — | — |
 | openjobsdata | greenhouse | unchanged | — | — | — |
 | openjobsdata | lever | unchanged | — | — | — |
-| commoncrawl | ashby | unchanged | — | — | — |
-| commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | lever | unchanged | — | — | — |
-| commoncrawl | lever | unchanged | — | — | — |
+| commoncrawl | ashby | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
+| commoncrawl | greenhouse | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
+| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
+| commoncrawl | greenhouse | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=boards.eu.greenhouse.io%2F*&output=json&showNumPages=true) | — | — | — |
+| commoncrawl | greenhouse | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.eu.greenhouse.io%2F*&output=json&showNumPages=true) | — | — | — |
+| commoncrawl | lever | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.lever.co%2F*&output=json&showNumPages=true) | — | — | — |
+| commoncrawl | lever | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.eu.lever.co%2F*&output=json&showNumPages=true) | — | — | — |
 | wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
-| wayback | greenhouse | fetched | 8 | 0 | — |
-| wayback | greenhouse | fetched | 21 | 1 | — |
-| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261216) | — | — | — |
+| wayback | greenhouse | fetched | 7 | 0 | — |
+| wayback | greenhouse | fetched | 10 | 1 | — |
+| wayback | lever | fetched | 5 | 1 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
@@ -53,7 +53,7 @@ Run: 2026-12-18T14:57:50.477Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6546 | +0 | -0 | 8743 |
-| greenhouse | 16228 | +1 | -0 | 16289 |
+| greenhouse | 16228 | +0 | -0 | 16289 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -89,8 +89,6 @@ Run: 2026-12-18T14:57:50.477Z
 | wayback | 264 | 22 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
-
-Added: eslfaceitgrouplimited
 
 ### lever — contribution by source
 
