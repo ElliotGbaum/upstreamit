@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-19T14:04:11.291Z
+Run: 2026-12-20T14:26:43.362Z
 
 ## Sources
 
@@ -17,9 +17,9 @@ Run: 2026-12-19T14:04:11.291Z
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
-| jobseek | ashby | unchanged | — | — | — |
-| jobseek | greenhouse | unchanged | — | — | — |
-| jobseek | lever | unchanged | — | — | — |
+| jobseek | ashby | fetched | 935 | 7 | `bd3365d` 2026-12-20 |
+| jobseek | greenhouse | fetched | 2553 | 22 | `bd3365d` 2026-12-20 |
+| jobseek | lever | fetched | 202 | 2 | `bd3365d` 2026-12-20 |
 | feashliaa | ashby | unchanged | — | — | — |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
@@ -35,25 +35,25 @@ Run: 2026-12-19T14:04:11.291Z
 | openjobsdata | ashby | unchanged | — | — | — |
 | openjobsdata | greenhouse | unchanged | — | — | — |
 | openjobsdata | lever | unchanged | — | — | — |
-| commoncrawl | ashby | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
-| commoncrawl | greenhouse | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
-| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
-| commoncrawl | greenhouse | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=boards.eu.greenhouse.io%2F*&output=json&showNumPages=true) | — | — | — |
-| commoncrawl | greenhouse | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.eu.greenhouse.io%2F*&output=json&showNumPages=true) | — | — | — |
-| commoncrawl | lever | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.lever.co%2F*&output=json&showNumPages=true) | — | — | — |
-| commoncrawl | lever | skipped — TypeError: fetch failed (https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.eu.lever.co%2F*&output=json&showNumPages=true) | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
-| wayback | greenhouse | fetched | 7 | 0 | — |
-| wayback | greenhouse | fetched | 10 | 1 | — |
-| wayback | lever | fetched | 5 | 1 | — |
+| commoncrawl | ashby | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
+| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
+| commoncrawl | greenhouse | fetched | 185 | 48 | — |
+| commoncrawl | greenhouse | fetched | 18 | 0 | — |
+| commoncrawl | greenhouse | fetched | 6 | 0 | — |
+| commoncrawl | lever | fetched | 0 | 29 | — |
+| commoncrawl | lever | fetched | 69 | 10 | — |
+| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
+| wayback | greenhouse | fetched | 4 | 1 | — |
+| wayback | greenhouse | fetched | 6 | 1 | — |
+| wayback | lever | fetched | 2 | 0 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6546 | +0 | -0 | 8743 |
-| greenhouse | 16228 | +0 | -0 | 16289 |
+| ashby | 6547 | +1 | -0 | 8744 |
+| greenhouse | 16237 | +9 | -0 | 16298 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -68,39 +68,43 @@ Run: 2026-12-19T14:04:11.291Z
 | openroles | 3529 | 40 |
 | feashliaa | 3161 | 4 |
 | wayback | 2775 | 248 |
-| jobseek | 933 | 7 |
+| jobseek | 935 | 8 |
 | outscal | 235 | 8 |
 | cryptojobs | 193 | 1 |
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
 
+Added: werkenbij-dsl-01
+
 ### greenhouse — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4191 |
+| hf-latmay | 14756 | 4190 |
 | feashliaa | 8333 | 141 |
-| commoncrawl | 7651 | 286 |
-| kalil | 7354 | 278 |
+| commoncrawl | 7682 | 295 |
+| kalil | 7354 | 277 |
 | openroles | 5280 | 54 |
-| jobseek | 2550 | 24 |
+| jobseek | 2553 | 24 |
 | outscal | 642 | 19 |
-| wayback | 264 | 22 |
+| wayback | 265 | 22 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
+
+Added: 4psnl, academyofartsandtechnology, acceleratelearning, acsg, activelyai, addictivedesertdesigns, aegissortation, affle, allbright
 
 ### lever — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 8886 | 4049 |
+| hf-latmay | 8886 | 4047 |
 | feashliaa | 4368 | 32 |
 | kalil | 2368 | 108 |
 | openroles | 1879 | 2 |
-| commoncrawl | 383 | 9 |
+| commoncrawl | 385 | 9 |
 | outscal | 314 | 12 |
-| jobseek | 201 | 1 |
+| jobseek | 202 | 1 |
 | cryptojobs | 51 | 0 |
 | wayback | 43 | 0 |
 | openjobsdata | 11 | 0 |
