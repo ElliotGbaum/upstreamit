@@ -142,6 +142,7 @@ agave
 agavegames
 agen
 agent
+agentdynamics
 agentio
 agentis-capital-advisors
 agentmail
@@ -250,6 +251,7 @@ altercall
 alterego
 alternativ
 alternativepayments
+alterra-labs
 altimate
 altis
 altis labs
@@ -275,6 +277,7 @@ americaachieves
 american terawatt
 american-housing
 american-turbines
+americanadvanced
 americanoperator
 americansupercritical
 ami
@@ -369,6 +372,7 @@ apple-roofing
 applied
 applied compute
 applied-behavioral-services
+appliedgeometry
 appliedlabs
 applike-group
 apply-opengradient
@@ -439,6 +443,7 @@ arqu
 arrakis
 array-behavioral-care
 arrive
+arsenals
 artafinance
 arteli
 artemis
@@ -538,6 +543,7 @@ audienceplus
 audiohook
 auditboard
 auditless
+aufinity-group
 aufinity-group-gmbh
 auger
 augmodo
@@ -552,6 +558,7 @@ aureliussystems
 auror
 aurora-operations-inc
 aurorasolar
+austinsensing
 authenticins
 authorium
 authzed
@@ -673,6 +680,7 @@ bench
 benchling
 benchmark analytics
 benchmarkhealth
+benchsci
 benepass
 benevity
 bento
@@ -698,6 +706,7 @@ beyondsports
 bhblasted
 bicara-therapeutics
 biconomy
+bidgely-inc
 bifrost
 big-leap-health
 bigeye
@@ -712,6 +721,7 @@ bind
 binks
 binti
 bio
+biobox
 biodefense-policyorg
 biofire
 biograph
@@ -722,6 +732,7 @@ bioscope ai
 biostate-ai
 bird
 birdie
+birdwood
 bitcoin-talent-co
 bite
 bitewell
@@ -1197,6 +1208,7 @@ codes-health
 codesphere
 codeway
 codex
+codio
 coefficientgiving
 coframe
 cogent-security
@@ -1279,6 +1291,7 @@ conductorone
 conduit
 conduit-health
 conduit-venture-labs
+conduitintelligence
 condukt
 conetic-group
 confiant
@@ -1320,6 +1333,7 @@ cooper-ai
 coperniq
 copilot
 copilot-money
+coprod
 coral
 coral care
 coralai
@@ -1333,6 +1347,7 @@ corevc
 corgi
 coris
 correlated-labs
+corridian
 corridor
 corridor-advisors
 cortea
@@ -1432,6 +1447,7 @@ cydea
 cygnify
 cylake-inc
 cylinderhealth
+cypherpunk
 cytix
 cytora.com
 cyvl
@@ -1548,6 +1564,7 @@ deposely
 depot
 depthfirst
 design-bundles
+designrulesco
 designworkstalent
 deta
 deta space
@@ -1603,6 +1620,7 @@ dittoai
 diversified-botanics
 divineresearch
 dlc-inc
+dmodel
 dnsfilter
 docebo
 docker
@@ -1662,6 +1680,7 @@ dropyacht
 droyd
 dryft
 dstlry
+dtact
 dualentry
 dubclub
 duck-duck-go
@@ -1701,6 +1720,7 @@ ease-in-out
 eastwoodcleef
 easygenerator
 easyllama.com
+easysoft
 ecarxgroup
 echelon
 echeloncareers
@@ -2018,6 +2038,7 @@ fireworks
 fireworks.ai
 firmable
 first
+first-bite
 first-resonance
 firstbase
 firstbaseio
@@ -2299,6 +2320,7 @@ getpinpoint
 getpluto
 getscope
 getshogun
+getsquire
 getting-attention
 ghost
 giddy
@@ -2423,6 +2445,7 @@ groundtruthlabs
 grow-inc
 grow-therapy
 growe-talents
+growetalents
 growfig
 growly
 growtherapy
@@ -2606,6 +2629,7 @@ homebound
 homemade
 homera-health
 homevision
+hone
 honey homes
 honeybook
 honeydew
@@ -2660,6 +2684,7 @@ humans-and
 humatahealth
 hume-ai
 humoniq
+huskeys
 hustlewing
 hutora
 hv
@@ -2802,6 +2827,7 @@ interface-ai
 interfere
 interplay
 interrahealth
+interview-kickstart
 intology
 intrinsic
 intrinsic-safety
@@ -2828,6 +2854,7 @@ iridiumc
 iris
 irissoftwaregroup
 ironcladhq
+ironstead
 ironwall
 irreducible
 irregular
@@ -3101,6 +3128,7 @@ langchain
 langdock
 langfuse
 lantern
+lanternhq
 lap
 lapel
 lapitopa.com
@@ -3267,8 +3295,10 @@ logiqal
 logos-space
 loki
 long-lake
+longtail-technologies
 longview
 loom
+loop-earplugs
 loopio
 loora
 loot-labs
@@ -3361,6 +3391,7 @@ makermaker.ai
 maki
 mako
 manager
+mandl
 mandolin
 mandrel
 maneuver-marketing
@@ -3584,6 +3615,7 @@ mobius ai
 modal
 modefair
 modelyst
+modern-industrials
 modernfertility
 modernfi
 moderntreasury
@@ -3670,6 +3702,7 @@ munich-electrification
 mural
 muse
 museapp
+mustardseed
 mutiny
 muun
 mux
@@ -3755,6 +3788,7 @@ netboxlabs
 netease
 netgear
 nethermind
+netholabs
 netic
 netpreme
 netspend-careers-page
@@ -3828,6 +3862,7 @@ nomos
 nooks
 noon-design
 nopan
+nopillo
 nord-security
 norm
 norm-ai
@@ -4197,6 +4232,7 @@ pathwork
 patlytics
 patreon
 patrianna
+patronus
 patternlabs
 pave
 pave-power
@@ -4336,6 +4372,7 @@ planteria
 plantingspace
 plasiv
 plasma
+plasma-industries
 plasmidsaurus
 platform-engineering
 platformed
@@ -4405,6 +4442,7 @@ polarisgrowth
 polaroid
 polarsteps
 polene-paris
+policylift
 poliigon
 polimorphic
 politanalytics
@@ -4707,6 +4745,7 @@ reflex
 reflexai
 reflexrobotics
 reflow
+refractal
 reframesystems
 regard
 regent
@@ -4730,6 +4769,7 @@ releventfp
 relevize
 reliable-robotics
 relling
+remanence
 remarcable-inc
 rematiq-gmbh
 rematter
@@ -4995,6 +5035,7 @@ savvyinsurance-trellis
 savvymoney
 sazabi
 sbs-comms
+scaffold
 scalar
 scale
 scale army careers
@@ -5051,6 +5092,7 @@ second-front-systems
 second-nature
 seconddinner
 secondnaturecomputing
+secureaiproject
 securebio
 secureframe
 securiti
@@ -5070,6 +5112,7 @@ sellerx
 sellfire
 sellscale
 sema4.ai
+semaloop
 semgrep
 sempe
 semperis
@@ -5114,6 +5157,7 @@ sewerai
 seyna
 sf-tensor
 sfcompute
+sfdata
 sfg20
 sgnlai
 sha384-s1kc3hbebapw2tzoa91q
@@ -5219,6 +5263,7 @@ skelar-platform
 sketch
 sketchbox
 sketchpro
+skiffra
 skiffra-ai
 skilljar
 skillz
@@ -5376,6 +5421,7 @@ spiegse
 spiff
 spikelabs
 spin
+spinorenergy
 spiral
 spiritus
 splitmetrics
@@ -5543,6 +5589,7 @@ sunrise
 sunset
 sunset-studios
 supa
+supa-uk
 supabase
 super.com
 superblocks
@@ -5639,10 +5686,12 @@ tacit
 tactiliarobotics
 tactiq
 tacto
+tae-power-solutions
 taekus
 tag
 tailor
 tailwind
+tailwindcare
 tajir
 take2
 tako
@@ -5742,6 +5791,7 @@ terac
 teraflow
 teragenenergy
 teraswitch
+tereina
 terminal
 terminal-industries
 tern
@@ -5765,6 +5815,7 @@ tetrix
 tetsuwan
 textio
 textla
+textlayer
 texture
 teya
 teza-technologies
@@ -6129,6 +6180,7 @@ vantagediscovery
 vantai
 vantheon
 vapi
+variance
 variant-fund
 varick-agents
 vasco
@@ -6174,6 +6226,7 @@ verint
 verisoul
 verkada
 verlo
+verne
 verne robotics
 verse.ai
 versemedical
@@ -6182,6 +6235,7 @@ vertical-aerospace
 verticalsemi
 vertice
 verto
+verustruct
 vesoma
 vessev
 vessl-ai
@@ -6289,6 +6343,7 @@ wabi
 wafer
 wagmo
 waitwhile
+wakefield
 wallbit
 wallstreetbets
 walrus
@@ -6521,6 +6576,7 @@ zep-ai
 zero
 zeroavia
 zerocater
+zerohomes
 zeromark
 zerorfi
 zettabyte-space

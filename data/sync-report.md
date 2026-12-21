@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-20T14:26:43.362Z
+Run: 2026-12-21T17:51:40.850Z
 
 ## Sources
 
@@ -11,15 +11,15 @@ Run: 2026-12-20T14:26:43.362Z
 | hf-latmay | lever | fetched | 8886 | 175992 | — |
 | backfill | ashby | fetched | 4174 | 1 | — |
 | workday-repair | workday | fetched | 1402 | 0 | — |
-| openroles | ashby | unchanged | — | — | — |
-| openroles | greenhouse | unchanged | — | — | — |
-| openroles | lever | unchanged | — | — | — |
+| openroles | ashby | fetched | 3651 | 0 | `1e8dca5` 2026-12-21 |
+| openroles | greenhouse | fetched | 5568 | 1 | `1e8dca5` 2026-12-21 |
+| openroles | lever | fetched | 1877 | 0 | `1e8dca5` 2026-12-21 |
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
-| jobseek | ashby | fetched | 935 | 7 | `bd3365d` 2026-12-20 |
-| jobseek | greenhouse | fetched | 2553 | 22 | `bd3365d` 2026-12-20 |
-| jobseek | lever | fetched | 202 | 2 | `bd3365d` 2026-12-20 |
+| jobseek | ashby | unchanged | — | — | — |
+| jobseek | greenhouse | unchanged | — | — | — |
+| jobseek | lever | unchanged | — | — | — |
 | feashliaa | ashby | unchanged | — | — | — |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
@@ -36,24 +36,24 @@ Run: 2026-12-20T14:26:43.362Z
 | openjobsdata | greenhouse | unchanged | — | — | — |
 | openjobsdata | lever | unchanged | — | — | — |
 | commoncrawl | ashby | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
-| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
-| commoncrawl | greenhouse | fetched | 185 | 48 | — |
-| commoncrawl | greenhouse | fetched | 18 | 0 | — |
-| commoncrawl | greenhouse | fetched | 6 | 0 | — |
-| commoncrawl | lever | fetched | 0 | 29 | — |
-| commoncrawl | lever | fetched | 69 | 10 | — |
-| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
-| wayback | greenhouse | fetched | 4 | 1 | — |
-| wayback | greenhouse | fetched | 6 | 1 | — |
-| wayback | lever | fetched | 2 | 0 | — |
+| commoncrawl | greenhouse | fetched | 1899 | 78 | — |
+| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&page=0 | — | — | — |
+| commoncrawl | greenhouse | unchanged | — | — | — |
+| commoncrawl | greenhouse | fetched | 385 | 34 | — |
+| commoncrawl | lever | unchanged | — | — | — |
+| commoncrawl | lever | unchanged | — | — | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
+| wayback | greenhouse | fetched | 8 | 0 | — |
+| wayback | greenhouse | fetched | 12 | 1 | — |
+| wayback | lever | fetched | 1 | 0 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6547 | +1 | -0 | 8744 |
-| greenhouse | 16237 | +9 | -0 | 16298 |
+| ashby | 6603 | +56 | -0 | 8800 |
+| greenhouse | 16286 | +51 | -2 | 16349 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -65,9 +65,9 @@ Run: 2026-12-20T14:26:43.362Z
 | commoncrawl | 4216 | 30 |
 | backfill | 4174 | 16 |
 | kalil | 4172 | 5 |
-| openroles | 3529 | 40 |
+| openroles | 3651 | 96 |
 | feashliaa | 3161 | 4 |
-| wayback | 2775 | 248 |
+| wayback | 2775 | 220 |
 | jobseek | 935 | 8 |
 | outscal | 235 | 8 |
 | cryptojobs | 193 | 1 |
@@ -75,24 +75,26 @@ Run: 2026-12-20T14:26:43.362Z
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
 
-Added: werkenbij-dsl-01
+Added: agentdynamics, alterra-labs, americanadvanced, appliedgeometry, arsenals, aufinity-group, austinsensing, benchsci, bidgely-inc, biobox, birdwood, codio, conduitintelligence, coprod, corridian, cypherpunk, designrulesco, dmodel, dtact, easysoft, … (56 total)
 
 ### greenhouse — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4190 |
-| feashliaa | 8333 | 141 |
-| commoncrawl | 7682 | 295 |
-| kalil | 7354 | 277 |
-| openroles | 5280 | 54 |
-| jobseek | 2553 | 24 |
+| hf-latmay | 14756 | 4049 |
+| feashliaa | 8333 | 135 |
+| commoncrawl | 7924 | 326 |
+| kalil | 7354 | 272 |
+| openroles | 5568 | 65 |
+| jobseek | 2553 | 23 |
 | outscal | 642 | 19 |
-| wayback | 265 | 22 |
+| wayback | 265 | 17 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
 
-Added: 4psnl, academyofartsandtechnology, acceleratelearning, acsg, activelyai, addictivedesertdesigns, aegissortation, affle, allbright
+Added: aoporphanpharmaceuticalsgmbh, atticor, bigosmanagement, code360, dawnaerospace, docker, dutchiepriv, enseradesign, ewor, finom, firmusenergy, flowdesk, fullmeasureeducation, fundbox, gantab, generalgalactic, gleanworkplace, heliogen, helloalfred58, hydrow, … (51 total)
+
+Removed: mofilm, signos
 
 ### lever — contribution by source
 
@@ -101,7 +103,7 @@ Added: 4psnl, academyofartsandtechnology, acceleratelearning, acsg, activelyai, 
 | hf-latmay | 8886 | 4047 |
 | feashliaa | 4368 | 32 |
 | kalil | 2368 | 108 |
-| openroles | 1879 | 2 |
+| openroles | 1877 | 2 |
 | commoncrawl | 385 | 9 |
 | outscal | 314 | 12 |
 | jobseek | 202 | 1 |
