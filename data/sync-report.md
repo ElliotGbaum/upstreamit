@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-21T17:51:40.850Z
+Run: 2026-12-22T15:49:52.854Z
 
 ## Sources
 
@@ -11,9 +11,9 @@ Run: 2026-12-21T17:51:40.850Z
 | hf-latmay | lever | fetched | 8886 | 175992 | — |
 | backfill | ashby | fetched | 4174 | 1 | — |
 | workday-repair | workday | fetched | 1402 | 0 | — |
-| openroles | ashby | fetched | 3651 | 0 | `1e8dca5` 2026-12-21 |
-| openroles | greenhouse | fetched | 5568 | 1 | `1e8dca5` 2026-12-21 |
-| openroles | lever | fetched | 1877 | 0 | `1e8dca5` 2026-12-21 |
+| openroles | ashby | unchanged | — | — | — |
+| openroles | greenhouse | unchanged | — | — | — |
+| openroles | lever | unchanged | — | — | — |
 | kalil | ashby | unchanged | — | — | — |
 | kalil | greenhouse | unchanged | — | — | — |
 | kalil | lever | unchanged | — | — | — |
@@ -35,16 +35,16 @@ Run: 2026-12-21T17:51:40.850Z
 | openjobsdata | ashby | unchanged | — | — | — |
 | openjobsdata | greenhouse | unchanged | — | — | — |
 | openjobsdata | lever | unchanged | — | — | — |
-| commoncrawl | ashby | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
-| commoncrawl | greenhouse | fetched | 1899 | 78 | — |
-| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&page=0 | — | — | — |
+| commoncrawl | ashby | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&showNumPages=true | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | fetched | 385 | 34 | — |
+| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
+| commoncrawl | greenhouse | unchanged | — | — | — |
+| commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
-| wayback | greenhouse | fetched | 8 | 0 | — |
-| wayback | greenhouse | fetched | 12 | 1 | — |
+| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261214 | — | — | — |
+| wayback | greenhouse | fetched | 7 | 0 | — |
+| wayback | greenhouse | fetched | 14 | 1 | — |
 | wayback | lever | fetched | 1 | 0 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
@@ -52,8 +52,8 @@ Run: 2026-12-21T17:51:40.850Z
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6603 | +56 | -0 | 8800 |
-| greenhouse | 16286 | +51 | -2 | 16349 |
+| ashby | 6603 | +0 | -0 | 8800 |
+| greenhouse | 16286 | +0 | -0 | 16349 |
 | lever | 9060 | +0 | -0 | 9071 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -75,26 +75,20 @@ Run: 2026-12-21T17:51:40.850Z
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
 
-Added: agentdynamics, alterra-labs, americanadvanced, appliedgeometry, arsenals, aufinity-group, austinsensing, benchsci, bidgely-inc, biobox, birdwood, codio, conduitintelligence, coprod, corridian, cypherpunk, designrulesco, dmodel, dtact, easysoft, … (56 total)
-
 ### greenhouse — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4049 |
+| hf-latmay | 14756 | 4048 |
 | feashliaa | 8333 | 135 |
 | commoncrawl | 7924 | 326 |
 | kalil | 7354 | 272 |
 | openroles | 5568 | 65 |
 | jobseek | 2553 | 23 |
 | outscal | 642 | 19 |
-| wayback | 265 | 17 |
+| wayback | 267 | 17 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
-
-Added: aoporphanpharmaceuticalsgmbh, atticor, bigosmanagement, code360, dawnaerospace, docker, dutchiepriv, enseradesign, ewor, finom, firmusenergy, flowdesk, fullmeasureeducation, fundbox, gantab, generalgalactic, gleanworkplace, heliogen, helloalfred58, hydrow, … (51 total)
-
-Removed: mofilm, signos
 
 ### lever — contribution by source
 
