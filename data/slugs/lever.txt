@@ -162,6 +162,7 @@ adpearance.com
 adtalent
 adtech
 adthena
+adunaglobal
 advance
 advancedagrilytics
 advancednavigation
@@ -176,6 +177,7 @@ ae-2
 aechelon
 aegisventures
 aeler
+aeon
 aeratechnology
 aerialapplications
 aerioncorp
@@ -290,6 +292,7 @@ aleysian
 alfresco
 algolia
 algorex
+algorized
 algotive
 alice
 alice-bob
@@ -469,6 +472,7 @@ aperohealth
 aperturehealth
 apex
 apex-ai
+apex-paramedics
 apexaba
 apexpi
 api-ux
@@ -555,7 +559,6 @@ archive
 archivecom
 archlet
 arcoeducacao
-arcr
 arctechnologies
 arcteryx.com
 area1security
@@ -671,6 +674,7 @@ atomtickets.com
 atonarp
 atp
 atrium
+atrium-therapeutics
 atscale
 atscale-2
 atsena
@@ -723,6 +727,7 @@ autoreturn
 autoroboto
 autosoftdms
 auw
+auxia
 av
 ava
 avalabs
@@ -1006,6 +1011,7 @@ bloc
 blockchaintechltd
 blocknative
 blockscore
+blockslearning
 blockspring
 blockstack
 blockswap
@@ -1027,6 +1033,7 @@ bluebottlecoffee
 bluecatnetworks
 bluecoding
 bluecore
+bluecore-energy
 bluedot
 blueengine
 blueflaire
@@ -1036,6 +1043,7 @@ bluelabs
 blueland
 bluelightconsulting
 blueliv
+bluematrix
 bluemesahealth
 bluenose
 blueoceanai
@@ -1054,6 +1062,7 @@ bluewheelmedia
 blum
 blur
 bn-mobile
+boardintelligence
 boastai
 boats
 bobanetwork
@@ -1163,6 +1172,7 @@ brightbytes
 brightcellars
 brighte
 brightedge
+brighterstridesaba
 brightfin
 brighthealthplan
 brighthire
@@ -1288,6 +1298,7 @@ campspot
 campusadv
 campuslogic
 campusworksinc
+camstex
 canaan
 canarytechnologies
 candidate
@@ -1307,6 +1318,7 @@ canva
 canvas
 canvas.technology
 canvasforum
+canvashomes
 canvasmedical
 canvasww
 capchase
@@ -1913,6 +1925,7 @@ crossvale
 crowdcast
 crowdfavorite
 crowdfireapp
+crowdhealth
 crowdriff
 crowdtap
 crowworks
@@ -2564,6 +2577,7 @@ episci
 epm
 epoch-ai
 epsilon3
+epwealth
 eqbank
 eql
 eqrx
@@ -2632,6 +2646,7 @@ everlane
 everlaw
 everli
 everlywell
+evernest
 everseen
 eversoundhq
 everstores
@@ -2651,6 +2666,7 @@ evolved-aerospace
 evooq
 evr
 evrealty-us
+evry-health
 exa-labs
 exabeam
 exactdata
@@ -2720,6 +2736,7 @@ fanatics
 fangconsulting
 fanhouse
 fantasy
+fantom-corporation
 faradayfuture
 farcast
 farewill
@@ -2727,6 +2744,7 @@ farfetch
 farmgirlflowers
 farmstead
 farmwise
+faspac
 fast
 fastcampus
 fastradius
@@ -2980,6 +2998,7 @@ fourth
 foxen
 foxitsoftware
 foxtrotco
+foxtrotdivision
 fp
 fracta
 fractal-is
@@ -3015,6 +3034,7 @@ freshworks
 frogslayer
 frontapp
 frontier
+frontier-power-usa
 frontify
 frontrangebio
 frontrungames
@@ -3065,6 +3085,7 @@ fwf
 fwgsolutions
 fynd
 fyusion
+fyzicalhq
 g2i
 gabbwireless
 gabi
@@ -3309,6 +3330,7 @@ gorillalogic
 goshippo
 gospotcheck
 gostudion
+gosuppli
 goswift
 gotab
 gotit
@@ -3356,6 +3378,7 @@ grax
 graylog
 grayscalable
 grayscale
+grcs-llc
 great-gray-group
 greatergoodhealth
 greenbits
@@ -3395,6 +3418,7 @@ growwithbamboo
 grundens
 gscloudsolutions
 gsr
+gtifabrication
 gtigrows
 gtrecruiting
 gts
@@ -4068,7 +4092,6 @@ jockmkt
 joe.coffee
 joebiden
 joelefrank
-johnson-hana
 joinandgrow
 joinassembly
 joinclubhouse
@@ -4252,7 +4275,6 @@ kivaai
 kivaconfections
 kiwi
 kiwico
-kixie
 kkbox
 kkcompany
 kkstream
@@ -4486,6 +4508,7 @@ leucine
 lev
 levadata
 level
+level-zero-health
 level2legal
 level99
 levelai
@@ -4499,6 +4522,7 @@ leverdemo193
 leverdemo93321
 leverdemo956
 leveredge
+leversys
 levertest
 leviathansecuritygroup
 levitasbio
@@ -4673,6 +4697,7 @@ lumafield
 lumahealth
 lumanu
 lumapictures
+lumaril-corporation
 lumary
 lumenenergy
 lumeon
@@ -5107,12 +5132,14 @@ modernanimal
 modernintelligence
 modernlife
 moderntimesbeer
+modicum
 modjo
 modsquad
 modsy
 modularps
 modulate
 moego
+mojave-energy-systems
 mojo-video
 mojotech
 mojovision
@@ -5164,6 +5191,7 @@ moroch
 mos
 mosaic-2
 mosaicbuilders
+mosaictherapy
 mostly-ai
 mostudio
 mote-hydrogen
@@ -5393,6 +5421,7 @@ nimbletalent
 nimbus
 ninjavan
 nio
+nio-usa
 nisos
 nist
 nisum
@@ -5484,6 +5513,7 @@ numero
 nuorder
 nuquantum
 nurix
+nurtureandnatureaba
 nurx
 nutcrackertherapeutics
 nutonomy
@@ -5491,6 +5521,7 @@ nutraclick
 nutrafol
 nuts.com
 nuuds
+nuvacore
 nuvalence
 nuviainc
 nuvoair
@@ -5500,7 +5531,6 @@ nveloptherapeutics
 nvisia
 nxcr
 nxscale
-nxtthingrpo
 nyansa
 nylas
 nymedia
@@ -5540,6 +5570,7 @@ odaportal
 odaseva
 oddin
 oddshot
+odin-dynamics
 odonnellsnider
 odysaviation
 offbeat
@@ -5551,6 +5582,7 @@ office-hours
 officeluv
 officengine
 ofo
+ognomy-sleep
 ogury
 oiapac
 oieurope
@@ -5581,6 +5613,7 @@ omnisci
 omnisend
 omniti
 onaroll
+onboarded
 onc-ai
 onceuponafarm
 ondeck
@@ -5601,6 +5634,7 @@ oneplus
 onerent
 onesignal
 oneteam
+onetogether-solutions
 oneup
 onfido
 oni
@@ -5939,6 +5973,7 @@ persona
 pestotech
 petalcard
 petcircle
+petdesk
 peteforamerica
 petfriendly
 petvisor
@@ -6285,7 +6320,6 @@ proper
 propervoltage
 prophethomes
 propriovision
-propsolutionsgroup
 prospectsplus
 prosper
 prosperworks
@@ -6381,6 +6415,7 @@ quantinuum
 quantlabs
 quantlane
 quantstamp
+quantum-health
 quantumcircuits
 quantummetric
 quantumscape
@@ -6583,6 +6618,7 @@ regrello
 regrow.ag
 reibus
 reifyhealth
+reign
 rekki
 relativity
 relativityspace
@@ -6800,6 +6836,7 @@ roomservice
 roosterteeth
 roostify
 root16
+rosaiclabs
 roserocket
 roshalimaging
 rosieapp
@@ -6902,6 +6939,7 @@ sapcorda
 sapiosciences
 sapling
 sar
+sarmal-inc
 saronic
 sarwa
 satelliteinnovations
@@ -6924,6 +6962,7 @@ savvyy
 say
 sayari
 sayurbox
+sbg-funding
 sbz
 scalablepress
 scalac
@@ -6942,7 +6981,6 @@ scanlinevfx
 scanpay
 scape
 sccfcu
-scheduleengine
 schibsted
 schmidt-entities
 schmidtfutures
@@ -7351,6 +7389,7 @@ soundfocus
 soundstack
 source
 source-medium
+source.ai
 sourceclear
 sourced
 sourceday
@@ -7451,7 +7490,6 @@ srcclr
 sshic
 sta
 stable
-stable-money1
 stablegains
 stachs
 stackadapt
@@ -7483,6 +7521,7 @@ starskyrobotics
 startengine
 startuplifers
 startuptap
+state-policy-network
 stateful
 statespacelabs
 statesproject
@@ -7697,12 +7736,14 @@ syntropy-net
 sysdig
 syslogic
 system1
+systemex
 systemsalliance
 sytac
 syw.com
 t0day
 t1
 t5datacenters
+t5datacenters-2
 t6talentpartners
 tableneeds
 tablexi
@@ -7894,6 +7935,7 @@ thebrowser-company
 thecitizenry
 thecontigroup
 thecoveteur
+theculinistas
 thedispatch
 thedodo.com
 theex
@@ -8069,6 +8111,7 @@ tonic
 toniclabs
 tonkean
 tonsser
+too-lost
 toole
 tooploox.com
 top
@@ -8121,6 +8164,7 @@ tradeshift
 tradesy
 trading-tv
 trailappliances
+traildsoftware
 trailofbits
 trainsweateat
 trainual
@@ -8277,7 +8321,6 @@ twingate
 twisp
 twistle
 twitch
-twodots
 twothink
 tx-inc.com
 txidigital
@@ -8365,6 +8408,7 @@ upguard
 uplift
 upmetrics
 uprightproject
+upscale-ai
 upserve
 upshot.io
 upshot.xyz
@@ -8407,6 +8451,7 @@ ushur
 usmobile
 util
 util-assist
+utilityglobal
 utilitywarehouse
 utopialabs
 utvate
@@ -8425,6 +8470,7 @@ valdeseng
 valence
 valgenesis
 valiantys
+valiantysfederal
 validere
 valimail
 valinor
@@ -8568,6 +8614,7 @@ vippetcare
 vipx-2
 vir
 viralogic
+virginiagreen
 virti-inc
 virtual-facility
 virtualclarity
@@ -8801,6 +8848,7 @@ wisdomai
 wisdomtree
 wisdomtree-2
 wise
+wise-integration
 wisecode
 wisesystems
 wisetack
@@ -8828,6 +8876,7 @@ wk
 wmg
 wolt
 wolve
+wolverineconstruction
 wolvgroup
 wombatsecurity
 wombo-ai
