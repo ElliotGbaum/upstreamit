@@ -1418,6 +1418,7 @@ creatoriq
 cred platform
 credal
 creditgenie
+credo
 credo.ai
 creem
 crete-professionals-alliance
@@ -2177,6 +2178,7 @@ forgepoint
 forma
 formal
 formance
+formationbio
 formbio
 forme financial
 formefinancial
@@ -3021,6 +3023,7 @@ k2space
 k42
 kaannan
 kafene
+kaigentic
 kairon-health
 kairos-project
 kaizen

@@ -14,6 +14,7 @@
 10alabs
 10beauty
 10pearls
+10pearlsamerica
 10pearlsuk
 10thousanddesign
 10up
@@ -788,6 +789,7 @@ alyne
 alyvant
 am-mech
 amaaner
+amach
 amaehealth
 amarok
 amb
@@ -2240,6 +2242,7 @@ boldbusiness
 boldin
 boldly
 boldmetrics
+boldscience
 boldvaluabletechnology
 bolingbrookvet
 boloai
