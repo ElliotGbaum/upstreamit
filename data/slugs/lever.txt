@@ -7183,7 +7183,6 @@ sigfig-2
 sighten
 sightmachine
 sightviewsoftware
-sigma-squared
 signal
 signaladvisors
 signalfx
@@ -7530,7 +7529,6 @@ statflo
 statuspageio
 statuspro
 stavvy
-stax
 staydalexander
 stayful
 steadily

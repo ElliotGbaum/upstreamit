@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-24T15:39:12.360Z
+Run: 2026-12-25T15:40:11.610Z
 
 ## Sources
 
@@ -14,9 +14,9 @@ Run: 2026-12-24T15:39:12.360Z
 | openroles | ashby | unchanged | — | — | — |
 | openroles | greenhouse | unchanged | — | — | — |
 | openroles | lever | unchanged | — | — | — |
-| kalil | ashby | fetched | 4512 | 1 | `d30f057` 2026-12-24 |
-| kalil | greenhouse | fetched | 7520 | 2 | `829896e` 2026-12-24 |
-| kalil | lever | fetched | 2294 | 0 | `829896e` 2026-12-24 |
+| kalil | ashby | fetched | 4506 | 1 | `d3716d0` 2026-12-24 |
+| kalil | greenhouse | fetched | 7503 | 2 | `9d6e955` 2026-12-24 |
+| kalil | lever | fetched | 2280 | 0 | `d3716d0` 2026-12-24 |
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
 | jobseek | lever | unchanged | — | — | — |
@@ -37,24 +37,24 @@ Run: 2026-12-24T15:39:12.360Z
 | openjobsdata | lever | unchanged | — | — | — |
 | commoncrawl | ashby | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&page=0 | — | — | — |
+| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261222 | — | — | — |
-| wayback | greenhouse | fetched | 6 | 0 | — |
-| wayback | greenhouse | fetched | 12 | 1 | — |
-| wayback | lever | fetched | 3 | 1 | — |
+| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261222 | — | — | — |
+| wayback | greenhouse | fetched | 9 | 0 | — |
+| wayback | greenhouse | fetched | 16 | 1 | — |
+| wayback | lever | fetched | 5 | 1 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6736 | +3 | -0 | 8933 |
-| greenhouse | 16508 | +3 | -0 | 16580 |
-| lever | 9110 | +1 | -0 | 9129 |
+| ashby | 6736 | +0 | -0 | 8933 |
+| greenhouse | 16505 | +0 | -3 | 16580 |
+| lever | 9108 | +0 | -2 | 9129 |
 | workday | 6785 | +0 | -0 | 12912 |
 
 ### ashby — contribution by source
@@ -62,7 +62,7 @@ Run: 2026-12-24T15:39:12.360Z
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
 | hf-latmay | 5736 | 696 |
-| kalil | 4512 | 93 |
+| kalil | 4506 | 93 |
 | commoncrawl | 4216 | 29 |
 | backfill | 4174 | 16 |
 | openroles | 3651 | 71 |
@@ -75,32 +75,30 @@ Run: 2026-12-24T15:39:12.360Z
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
 
-Added: credo, formationbio, kaigentic
-
 ### greenhouse — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4055 |
+| hf-latmay | 14756 | 4056 |
 | feashliaa | 8333 | 136 |
-| commoncrawl | 7924 | 309 |
-| kalil | 7520 | 494 |
+| commoncrawl | 7924 | 308 |
+| kalil | 7503 | 491 |
 | openroles | 5568 | 58 |
 | jobseek | 2553 | 23 |
 | outscal | 642 | 18 |
-| wayback | 268 | 16 |
+| wayback | 269 | 16 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
 
-Added: 10pearlsamerica, amach, boldscience
+Removed: ambassadorchristianschool, fulcrumgt, steelpointsolutions
 
 ### lever — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 8886 | 4030 |
+| hf-latmay | 8886 | 4032 |
 | feashliaa | 4368 | 32 |
-| kalil | 2294 | 158 |
+| kalil | 2280 | 156 |
 | openroles | 1877 | 0 |
 | commoncrawl | 385 | 4 |
 | outscal | 314 | 12 |
@@ -109,7 +107,7 @@ Added: 10pearlsamerica, amach, boldscience
 | wayback | 43 | 0 |
 | openjobsdata | 11 | 0 |
 
-Added: a1-home-solutions
+Removed: sigma-squared, stax
 
 ### workday — contribution by source
 
