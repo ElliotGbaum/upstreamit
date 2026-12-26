@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-25T15:40:11.610Z
+Run: 2026-12-26T14:52:09.960Z
 
 ## Sources
 
@@ -14,9 +14,9 @@ Run: 2026-12-25T15:40:11.610Z
 | openroles | ashby | unchanged | — | — | — |
 | openroles | greenhouse | unchanged | — | — | — |
 | openroles | lever | unchanged | — | — | — |
-| kalil | ashby | fetched | 4506 | 1 | `d3716d0` 2026-12-24 |
-| kalil | greenhouse | fetched | 7503 | 2 | `9d6e955` 2026-12-24 |
-| kalil | lever | fetched | 2280 | 0 | `d3716d0` 2026-12-24 |
+| kalil | ashby | fetched | 4501 | 1 | `350908e` 2026-12-26 |
+| kalil | greenhouse | fetched | 7501 | 2 | `350908e` 2026-12-26 |
+| kalil | lever | unchanged | — | — | — |
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
 | jobseek | lever | unchanged | — | — | — |
@@ -35,16 +35,16 @@ Run: 2026-12-25T15:40:11.610Z
 | openjobsdata | ashby | unchanged | — | — | — |
 | openjobsdata | greenhouse | unchanged | — | — | — |
 | openjobsdata | lever | unchanged | — | — | — |
-| commoncrawl | ashby | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
+| commoncrawl | ashby | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
+| commoncrawl | greenhouse | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&page=0 | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261222 | — | — | — |
-| wayback | greenhouse | fetched | 9 | 0 | — |
-| wayback | greenhouse | fetched | 16 | 1 | — |
+| wayback | greenhouse | fetched | 6 | 0 | — |
+| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261224) | — | — | — |
 | wayback | lever | fetched | 5 | 1 | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
@@ -53,8 +53,8 @@ Run: 2026-12-25T15:40:11.610Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6736 | +0 | -0 | 8933 |
-| greenhouse | 16505 | +0 | -3 | 16580 |
-| lever | 9108 | +0 | -2 | 9129 |
+| greenhouse | 16504 | +0 | -1 | 16580 |
+| lever | 9108 | +0 | -0 | 9129 |
 | workday | 6785 | +0 | -0 | 12912 |
 
 ### ashby — contribution by source
@@ -62,7 +62,7 @@ Run: 2026-12-25T15:40:11.610Z
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
 | hf-latmay | 5736 | 696 |
-| kalil | 4506 | 93 |
+| kalil | 4501 | 93 |
 | commoncrawl | 4216 | 29 |
 | backfill | 4174 | 16 |
 | openroles | 3651 | 71 |
@@ -82,7 +82,7 @@ Run: 2026-12-25T15:40:11.610Z
 | hf-latmay | 14756 | 4056 |
 | feashliaa | 8333 | 136 |
 | commoncrawl | 7924 | 308 |
-| kalil | 7503 | 491 |
+| kalil | 7501 | 490 |
 | openroles | 5568 | 58 |
 | jobseek | 2553 | 23 |
 | outscal | 642 | 18 |
@@ -90,7 +90,7 @@ Run: 2026-12-25T15:40:11.610Z
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
 
-Removed: ambassadorchristianschool, fulcrumgt, steelpointsolutions
+Removed: sphereit
 
 ### lever — contribution by source
 
@@ -106,8 +106,6 @@ Removed: ambassadorchristianschool, fulcrumgt, steelpointsolutions
 | cryptojobs | 51 | 0 |
 | wayback | 43 | 0 |
 | openjobsdata | 11 | 0 |
-
-Removed: sigma-squared, stax
 
 ### workday — contribution by source
 

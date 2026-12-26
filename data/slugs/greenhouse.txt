@@ -13532,7 +13532,6 @@ spell
 spencer
 spf
 sphereentertainment
-sphereit
 sphinxdefense
 spicyhrintegrationsandbox
 spideroak
