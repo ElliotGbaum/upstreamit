@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-26T14:52:09.960Z
+Run: 2026-12-27T15:16:41.089Z
 
 ## Sources
 
@@ -14,12 +14,12 @@ Run: 2026-12-26T14:52:09.960Z
 | openroles | ashby | unchanged | — | — | — |
 | openroles | greenhouse | unchanged | — | — | — |
 | openroles | lever | unchanged | — | — | — |
-| kalil | ashby | fetched | 4501 | 1 | `350908e` 2026-12-26 |
-| kalil | greenhouse | fetched | 7501 | 2 | `350908e` 2026-12-26 |
-| kalil | lever | unchanged | — | — | — |
-| jobseek | ashby | unchanged | — | — | — |
-| jobseek | greenhouse | unchanged | — | — | — |
-| jobseek | lever | unchanged | — | — | — |
+| kalil | ashby | fetched | 4495 | 1 | `d447ed1` 2026-12-26 |
+| kalil | greenhouse | unchanged | — | — | — |
+| kalil | lever | fetched | 2279 | 0 | `d447ed1` 2026-12-26 |
+| jobseek | ashby | fetched | 935 | 7 | `c4b0156` 2026-12-27 |
+| jobseek | greenhouse | fetched | 2553 | 22 | `c4b0156` 2026-12-27 |
+| jobseek | lever | fetched | 202 | 2 | `c4b0156` 2026-12-27 |
 | feashliaa | ashby | unchanged | — | — | — |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
@@ -35,7 +35,7 @@ Run: 2026-12-26T14:52:09.960Z
 | openjobsdata | ashby | unchanged | — | — | — |
 | openjobsdata | greenhouse | unchanged | — | — | — |
 | openjobsdata | lever | unchanged | — | — | — |
-| commoncrawl | ashby | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&page=0 | — | — | — |
+| commoncrawl | ashby | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=jobs.ashbyhq.com%2F*&output=json&showNumPages=true | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | skipped — HTTP 503 Service Temporarily Unavailable for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&page=0 | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
@@ -43,17 +43,17 @@ Run: 2026-12-26T14:52:09.960Z
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261222 | — | — | — |
-| wayback | greenhouse | fetched | 6 | 0 | — |
-| wayback | greenhouse | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=job-boards.eu.greenhouse.io*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261224) | — | — | — |
-| wayback | lever | fetched | 5 | 1 | — |
+| wayback | greenhouse | fetched | 0 | 0 | — |
+| wayback | greenhouse | fetched | 5 | 1 | — |
+| wayback | lever | skipped — TypeError: fetch failed (https://web.archive.org/cdx/search/cdx?url=jobs.eu.lever.co*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261225) | — | — | — |
 | manual | ashby | fetched | 0 | 0 | — |
 
 ## Store
 
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
-| ashby | 6736 | +0 | -0 | 8933 |
-| greenhouse | 16504 | +0 | -1 | 16580 |
+| ashby | 6735 | +0 | -1 | 8933 |
+| greenhouse | 16504 | +0 | -0 | 16580 |
 | lever | 9108 | +0 | -0 | 9129 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -62,7 +62,7 @@ Run: 2026-12-26T14:52:09.960Z
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
 | hf-latmay | 5736 | 696 |
-| kalil | 4501 | 93 |
+| kalil | 4495 | 92 |
 | commoncrawl | 4216 | 29 |
 | backfill | 4174 | 16 |
 | openroles | 3651 | 71 |
@@ -74,6 +74,8 @@ Run: 2026-12-26T14:52:09.960Z
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
+
+Removed: forwardblue
 
 ### greenhouse — contribution by source
 
@@ -90,15 +92,13 @@ Run: 2026-12-26T14:52:09.960Z
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
 
-Removed: sphereit
-
 ### lever — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
 | hf-latmay | 8886 | 4032 |
 | feashliaa | 4368 | 32 |
-| kalil | 2280 | 156 |
+| kalil | 2279 | 156 |
 | openroles | 1877 | 0 |
 | commoncrawl | 385 | 4 |
 | outscal | 314 | 12 |
