@@ -113,6 +113,7 @@ adaptive-ml
 adaptivesecurity
 adapty-io
 adaptyv
+adc
 adclear
 addi
 additiveai
@@ -689,6 +690,7 @@ bedrock-robotics
 bedrockocean
 beeble
 beeper
+beforepay
 believer
 belisar
 belvo
@@ -1306,6 +1308,7 @@ compyl
 comstruct
 comulate
 comun
+concept
 conception
 concourse
 concoursetech
@@ -1706,6 +1709,7 @@ dreamerlabs
 dreamhq
 dreamthree
 dressly
+driva
 drivewealth
 drogue
 dropyacht
@@ -1962,6 +1966,7 @@ eztexting
 f
 f.actor
 f2-ai
+f7d8749a-72d6-407c-bf98-292ea630c73a
 fab2
 fable
 fabrion
@@ -2171,6 +2176,7 @@ foresight
 foresight diagnostics inc.
 foresight-health
 foresite-labs-fl2024-006
+forethought
 forgd-ai
 forge
 forgeatomics
@@ -2326,6 +2332,7 @@ genera
 general-context
 general-counsel-ai
 general-medicine
+generalastronautics
 generalbattery
 generalcompute
 generalflash
@@ -2970,6 +2977,7 @@ jobs-page-0a2deccf-d3c9-4357-814f-dc13864a1553
 jobs-page-4dc2685b-eb82-46d1-a3f9-1f0764dba814
 jobs-valence
 jobs.ashbyhq.com
+jobs.flight
 jobs.lever.co
 join9am
 joinarc
@@ -3005,7 +3013,6 @@ junction
 junehomes
 juni
 junior
-junip
 junipersquare
 juno
 junto.eu
@@ -4175,6 +4182,7 @@ originhq
 orion
 orionsleep
 orita
+orium
 ornn
 orpex
 ortet
@@ -4780,6 +4788,7 @@ rallyxyz
 ramielcapital
 ramp
 range
+range.energy
 rapdev
 rapid-pioneers
 raptive
@@ -6350,6 +6359,7 @@ verge-labs
 verified
 verint
 verisoul
+verita
 verkada
 verlo
 verne
@@ -6543,6 +6553,7 @@ whoop
 whop
 widefield security
 widgetfactory
+wildfireenergy
 willow-health
 willowvoice
 willreed
