@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-29T16:29:36.759Z
+Run: 2026-12-30T16:31:04.397Z
 
 ## Sources
 
@@ -14,9 +14,9 @@ Run: 2026-12-29T16:29:36.759Z
 | openroles | ashby | unchanged | — | — | — |
 | openroles | greenhouse | unchanged | — | — | — |
 | openroles | lever | unchanged | — | — | — |
-| kalil | ashby | fetched | 4490 | 1 | `a3c7b52` 2026-12-29 |
-| kalil | greenhouse | fetched | 7494 | 2 | `a3c7b52` 2026-12-29 |
-| kalil | lever | fetched | 2277 | 0 | `a3c7b52` 2026-12-29 |
+| kalil | ashby | unchanged | — | — | — |
+| kalil | greenhouse | fetched | 7488 | 2 | `2586b52` 2026-12-30 |
+| kalil | lever | fetched | 2273 | 0 | `2586b52` 2026-12-30 |
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
 | jobseek | lever | unchanged | — | — | — |
@@ -26,9 +26,9 @@ Run: 2026-12-29T16:29:36.759Z
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | unchanged | — | — | — |
-| cryptojobs | greenhouse | unchanged | — | — | — |
-| cryptojobs | lever | unchanged | — | — | — |
+| cryptojobs | ashby | fetched | 194 | 228 | `434315b` 2026-12-30 |
+| cryptojobs | greenhouse | fetched | 106 | 317 | `434315b` 2026-12-30 |
+| cryptojobs | lever | fetched | 51 | 372 | `434315b` 2026-12-30 |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -37,12 +37,12 @@ Run: 2026-12-29T16:29:36.759Z
 | openjobsdata | lever | unchanged | — | — | — |
 | commoncrawl | ashby | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | fetched | 113 | 48 | — |
+| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 503 Service Unavailable for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261227 | — | — | — |
+| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261227 | — | — | — |
 | wayback | greenhouse | fetched | 0 | 0 | — |
 | wayback | greenhouse | fetched | 0 | 0 | — |
 | wayback | lever | fetched | 0 | 0 | — |
@@ -53,7 +53,7 @@ Run: 2026-12-29T16:29:36.759Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6746 | +0 | -0 | 8945 |
-| greenhouse | 16504 | +0 | -1 | 16590 |
+| greenhouse | 16504 | +0 | -0 | 16590 |
 | lever | 9108 | +0 | -0 | 9129 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -70,7 +70,7 @@ Run: 2026-12-29T16:29:36.759Z
 | wayback | 2929 | 61 |
 | jobseek | 935 | 8 |
 | outscal | 235 | 8 |
-| cryptojobs | 193 | 1 |
+| cryptojobs | 194 | 1 |
 | jobsync | 120 | 0 |
 | tjwenger | 75 | 0 |
 | openjobsdata | 71 | 0 |
@@ -82,15 +82,13 @@ Run: 2026-12-29T16:29:36.759Z
 | hf-latmay | 14756 | 4041 |
 | feashliaa | 8333 | 135 |
 | commoncrawl | 7924 | 307 |
-| kalil | 7494 | 489 |
-| openroles | 5589 | 59 |
-| jobseek | 2553 | 23 |
+| kalil | 7488 | 489 |
+| openroles | 5589 | 60 |
+| jobseek | 2553 | 24 |
 | outscal | 642 | 18 |
 | wayback | 269 | 16 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
-
-Removed: cfgmerchantsolutions
 
 ### lever — contribution by source
 
@@ -98,7 +96,7 @@ Removed: cfgmerchantsolutions
 | --- | --- | --- |
 | hf-latmay | 8886 | 4038 |
 | feashliaa | 4368 | 32 |
-| kalil | 2277 | 156 |
+| kalil | 2273 | 156 |
 | openroles | 1846 | 0 |
 | commoncrawl | 385 | 4 |
 | outscal | 314 | 12 |
