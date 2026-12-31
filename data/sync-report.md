@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-30T16:31:04.397Z
+Run: 2026-12-31T16:20:06.067Z
 
 ## Sources
 
@@ -15,20 +15,20 @@ Run: 2026-12-30T16:31:04.397Z
 | openroles | greenhouse | unchanged | — | — | — |
 | openroles | lever | unchanged | — | — | — |
 | kalil | ashby | unchanged | — | — | — |
-| kalil | greenhouse | fetched | 7488 | 2 | `2586b52` 2026-12-30 |
-| kalil | lever | fetched | 2273 | 0 | `2586b52` 2026-12-30 |
+| kalil | greenhouse | unchanged | — | — | — |
+| kalil | lever | unchanged | — | — | — |
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
 | jobseek | lever | unchanged | — | — | — |
-| feashliaa | ashby | unchanged | — | — | — |
+| feashliaa | ashby | fetched | 3167 | 0 | `b35c2eb` 2026-12-31 |
 | feashliaa | greenhouse | unchanged | — | — | — |
 | feashliaa | lever | unchanged | — | — | — |
 | feashliaa | workday | unchanged | — | — | — |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
-| cryptojobs | ashby | fetched | 194 | 228 | `434315b` 2026-12-30 |
-| cryptojobs | greenhouse | fetched | 106 | 317 | `434315b` 2026-12-30 |
-| cryptojobs | lever | fetched | 51 | 372 | `434315b` 2026-12-30 |
+| cryptojobs | ashby | unchanged | — | — | — |
+| cryptojobs | greenhouse | unchanged | — | — | — |
+| cryptojobs | lever | unchanged | — | — | — |
 | outscal | ashby | unchanged | — | — | — |
 | outscal | greenhouse | unchanged | — | — | — |
 | outscal | lever | unchanged | — | — | — |
@@ -37,7 +37,7 @@ Run: 2026-12-30T16:31:04.397Z
 | openjobsdata | lever | unchanged | — | — | — |
 | commoncrawl | ashby | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | skipped — HTTP 504 Gateway Time-out for https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=job-boards.greenhouse.io%2F*&output=json&showNumPages=true | — | — | — |
+| commoncrawl | greenhouse | fetched | 2051 | 49 | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
@@ -53,7 +53,7 @@ Run: 2026-12-30T16:31:04.397Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6746 | +0 | -0 | 8945 |
-| greenhouse | 16504 | +0 | -0 | 16590 |
+| greenhouse | 16537 | +33 | -0 | 16623 |
 | lever | 9108 | +0 | -0 | 9129 |
 | workday | 6785 | +0 | -0 | 12912 |
 
@@ -66,7 +66,7 @@ Run: 2026-12-30T16:31:04.397Z
 | commoncrawl | 4364 | 38 |
 | backfill | 4174 | 16 |
 | openroles | 3611 | 21 |
-| feashliaa | 3161 | 4 |
+| feashliaa | 3167 | 4 |
 | wayback | 2929 | 61 |
 | jobseek | 935 | 8 |
 | outscal | 235 | 8 |
@@ -79,16 +79,18 @@ Run: 2026-12-30T16:31:04.397Z
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4041 |
+| hf-latmay | 14756 | 4039 |
 | feashliaa | 8333 | 135 |
-| commoncrawl | 7924 | 307 |
-| kalil | 7488 | 489 |
+| commoncrawl | 8049 | 340 |
+| kalil | 7488 | 478 |
 | openroles | 5589 | 60 |
 | jobseek | 2553 | 24 |
 | outscal | 642 | 18 |
 | wayback | 269 | 16 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
+
+Added: apluschildrensacademy, atlasignotacareers, ballardheatingcoolingelectricandplumbing, barberpreparatoryacademy, beamlink, beis, bespoketechnologies, blackoretechnologiesinc, blueskypestcontrol, boldcharterschool, bostonathleticassociation, bridgespreparatoryacademy, casepreparatoryacademy, cgearlycareers, chastainvets, clevelandcollegepreparatoryschool, corvusrobotics, cpminternal, cscale, cshospital, … (33 total)
 
 ### lever — contribution by source
 
