@@ -1,6 +1,6 @@
 # Slug sync report
 
-Run: 2026-12-31T16:20:06.067Z
+Run: 2027-01-01T16:36:57.347Z
 
 ## Sources
 
@@ -20,10 +20,10 @@ Run: 2026-12-31T16:20:06.067Z
 | jobseek | ashby | unchanged | — | — | — |
 | jobseek | greenhouse | unchanged | — | — | — |
 | jobseek | lever | unchanged | — | — | — |
-| feashliaa | ashby | fetched | 3167 | 0 | `b35c2eb` 2026-12-31 |
-| feashliaa | greenhouse | unchanged | — | — | — |
-| feashliaa | lever | unchanged | — | — | — |
-| feashliaa | workday | unchanged | — | — | — |
+| feashliaa | ashby | unchanged | — | — | — |
+| feashliaa | greenhouse | fetched | 9671 | 0 | `5f171ec` 2026-12-31 |
+| feashliaa | lever | fetched | 4389 | 0 | `ca33e8b` 2026-12-31 |
+| feashliaa | workday | fetched | 7297 | 0 | `a217449` 2026-12-31 |
 | jobsync | ashby | unchanged | — | — | — |
 | tjwenger | ashby | unchanged | — | — | — |
 | cryptojobs | ashby | unchanged | — | — | — |
@@ -37,12 +37,12 @@ Run: 2026-12-31T16:20:06.067Z
 | openjobsdata | lever | unchanged | — | — | — |
 | commoncrawl | ashby | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
-| commoncrawl | greenhouse | fetched | 2051 | 49 | — |
+| commoncrawl | greenhouse | fetched | 185 | 48 | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | greenhouse | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
 | commoncrawl | lever | unchanged | — | — | — |
-| wayback | ashby | skipped — HTTP 504 Gateway Time-out for https://web.archive.org/cdx/search/cdx?url=jobs.ashbyhq.com*&output=json&fl=original&collapse=urlkey&limit=200000&from=20261227 | — | — | — |
+| wayback | ashby | fetched | 0 | 0 | — |
 | wayback | greenhouse | fetched | 0 | 0 | — |
 | wayback | greenhouse | fetched | 0 | 0 | — |
 | wayback | lever | fetched | 0 | 0 | — |
@@ -53,9 +53,9 @@ Run: 2026-12-31T16:20:06.067Z
 | ATS | Active slugs | Added | Removed | Tracked total |
 | --- | --- | --- | --- | --- |
 | ashby | 6746 | +0 | -0 | 8945 |
-| greenhouse | 16537 | +33 | -0 | 16623 |
+| greenhouse | 16592 | +55 | -0 | 16678 |
 | lever | 9108 | +0 | -0 | 9129 |
-| workday | 6785 | +0 | -0 | 12912 |
+| workday | 7297 | +596 | -84 | 13508 |
 
 ### ashby — contribution by source
 
@@ -79,28 +79,28 @@ Run: 2026-12-31T16:20:06.067Z
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| hf-latmay | 14756 | 4039 |
-| feashliaa | 8333 | 135 |
-| commoncrawl | 8049 | 340 |
-| kalil | 7488 | 478 |
-| openroles | 5589 | 60 |
+| hf-latmay | 14756 | 4035 |
+| feashliaa | 9671 | 190 |
+| commoncrawl | 8049 | 230 |
+| kalil | 7488 | 453 |
+| openroles | 5589 | 58 |
 | jobseek | 2553 | 24 |
 | outscal | 642 | 18 |
 | wayback | 269 | 16 |
 | openjobsdata | 263 | 0 |
 | cryptojobs | 106 | 2 |
 
-Added: apluschildrensacademy, atlasignotacareers, ballardheatingcoolingelectricandplumbing, barberpreparatoryacademy, beamlink, beis, bespoketechnologies, blackoretechnologiesinc, blueskypestcontrol, boldcharterschool, bostonathleticassociation, bridgespreparatoryacademy, casepreparatoryacademy, cgearlycareers, chastainvets, clevelandcollegepreparatoryschool, corvusrobotics, cpminternal, cscale, cshospital, … (33 total)
+Added: archerlewisservicesllc, arkanalaboratories, artlogic35, ashleydigital, asphaltgreen, bibibopcareers, chukmedia, doordashglobal2, guthriepet, hanwhaconvergence, lewisanimalhospital, lorainpreparatoryacademy, lubbockheartsurgicalhospital, lykosmedical, magnoliaheatingandcooling, maximizer, methodistmckinneyhospital, mfsgtechnologiesindia, miraklamer, mypattern, … (55 total)
 
 ### lever — contribution by source
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
 | hf-latmay | 8886 | 4038 |
-| feashliaa | 4368 | 32 |
+| feashliaa | 4389 | 32 |
 | kalil | 2273 | 156 |
 | openroles | 1846 | 0 |
-| commoncrawl | 385 | 4 |
+| commoncrawl | 385 | 2 |
 | outscal | 314 | 12 |
 | jobseek | 202 | 0 |
 | cryptojobs | 51 | 0 |
@@ -111,5 +111,9 @@ Added: apluschildrensacademy, atlasignotacareers, ballardheatingcoolingelectrica
 
 | Source | Slugs | Unique to this source |
 | --- | --- | --- |
-| feashliaa | 6785 | 5383 |
+| feashliaa | 7297 | 5895 |
 | workday-repair | 1402 | 0 |
+
+Added: 3m|wd1|search, 9dot|wd503|9dot_careers, 9dot|wd503|pie-az_careers, 9dot|wd503|pie-il_careers, 9dot|wd503|pie_programs, aaco|wd105|aaco_careers, aah|wd115|external, aah|wd115|scotland-external, aampower|wd1|aam-career-site, aaon|wd108|aaon, aaregional|wd503|search, abcfws|wd1|abcfws, abcsupply|wd1|abcinteriors, abcsupply|wd1|abcsupplyoutdoorsolutionscareers, abercrombie|wd108|anf, abinbev|wd1|can, accelentertainment|wd12|fpcareers, accendra|wd504|accendracareers, acquireai|wd102|acquire, acushnetgolf|wd12|acu-internship, … (596 total)
+
+Removed: aah|wd5|external, aah|wd5|scotland-external, altru|wd1|careers, amadeus|wd3|jobs, asuprep|wd5|asup, atmosenergy|wd5|external_career_site, barnhillcontracting|wd5|barnhill_opportunities, barnhillcontracting|wd5|barnhill_trade_opportunities, barnhillcontracting|wd5|cdl, bonadio|wd5|bonadio_careers, braunability|wd1|arch_retail_careers, busey|wd5|busey, busey|wd5|firstech, castandcrew|wd5|backstage, castandcrew|wd5|castandcrew, cff|wd1|explore-career-opportunities, chop|wd5|chopexternalcareers, chukchansigold|wd1|cgrccareers, clayutility|wd5|careers, cliftonlarsonallen|wd1|cla, … (84 total)
